@@ -1,0 +1,41 @@
+# 本地环境与密钥
+.env
+.env.*
+!.env.example
+
+# Python 与工具缓存
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+
+# 本地实验产物与归档
+records/
+experiment/
+tmp/
+其它/
+.hermes/
+skills/assessment_skills/
+
+# 大型数据集按需下载，不随仓库发布
+dataset/databases/
+dataset/buyer/
+dataset/评估数据集/
+
+# 未公开文档与本机运行脚本
+docs/*.docx
+docs/近期实验总结.md
+docs/图标备份/
+docs/框架图参考/
+scripts/启动Today反代.sh
+scripts/等待并运行第三客户端未压缩实验.sh
+scripts/运行剩余四客户端未压缩实验.sh
+tests/test_reasoning_probe.py
+tests/client/test_bidding.py
+tests/test_federated.py
+tests/test_final_test_skill_evaluation.py
+tests/test_incentives.py
+tests/test_shared_volume_plan.py
+tests/test_sql_assessment.py
+tests/test_sql_thinking.py

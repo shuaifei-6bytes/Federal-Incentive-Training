@@ -1,0 +1,3200 @@
+{
+  "source_revision": "4068469807b255fcfc0816bdd520946fe460d256",
+  "train_archive_url": "https://bird-bench.oss-cn-beijing.aliyuncs.com/train.zip",
+  "train_archive_bytes": 8919543554,
+  "database_count": 69,
+  "databases": {
+    "address": {
+      "sqlite": "databases/address/address.sqlite",
+      "sqlite_sha256": "cc75a98289fc6998bb0cc314306b92277f23c97000ef3f2bd0d8b220cb1e8771",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "address.sqlite": {
+          "size": 26550272,
+          "sha256": "cc75a98289fc6998bb0cc314306b92277f23c97000ef3f2bd0d8b220cb1e8771"
+        },
+        "database_description/CBSA.csv": {
+          "size": 256,
+          "sha256": "b2ad7d07d00ac9d5ad0f9462f71111b9222dc2a15614c06e3316711943f9b43c"
+        },
+        "database_description/alias.csv": {
+          "size": 170,
+          "sha256": "a397c6cfdb504b300d04a83ea4d4f57a86c46ab375f0254724bc4a1cea734170"
+        },
+        "database_description/area_code.csv": {
+          "size": 184,
+          "sha256": "897e3f81f11972d808eef092915aac4f3fe715589b3498f2281d8d9d8932f4bd"
+        },
+        "database_description/avoid.csv": {
+          "size": 179,
+          "sha256": "3faabbdace4e28907acb874ddb07410663138b0851fc73ee92ef7de04d8490d8"
+        },
+        "database_description/congress.csv": {
+          "size": 933,
+          "sha256": "23633041f8deaaed6db8aced6a3c988bc36cd492085399f6287df3cd55e03730"
+        },
+        "database_description/country.csv": {
+          "size": 224,
+          "sha256": "073846e1177e731790dee00901ea053b7ccc2236e38a1ca1d801315421ab0be3"
+        },
+        "database_description/state.csv": {
+          "size": 164,
+          "sha256": "23f6ef6f8ead87ad67a3337cda3b23fecc2396470c685982c019c5de3ea2b21d"
+        },
+        "database_description/zip_congress.csv": {
+          "size": 167,
+          "sha256": "5817d220db3e6eabf28728525e0f7cff88b86bd9a66fa21fa9e041ea7990c6eb"
+        },
+        "database_description/zip_data.csv": {
+          "size": 6403,
+          "sha256": "7f8eb9d85747e84dc6030e935ac09f8fbbe74314f335b7d07fb52613b5d47ffb"
+        },
+        "schema.sql": {
+          "size": 4155,
+          "sha256": "f7e82b25bf0c7c443575270f9495e70117d56053f75262dbae2a650f43b4de5a"
+        }
+      }
+    },
+    "airline": {
+      "sqlite": "databases/airline/airline.sqlite",
+      "sqlite_sha256": "50308a01c2467df9370ce6ee45595c97af2a06b73e195f52444406d4cdad08a8",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "airline.sqlite": {
+          "size": 122699776,
+          "sha256": "50308a01c2467df9370ce6ee45595c97af2a06b73e195f52444406d4cdad08a8"
+        },
+        "database_description/Air Carriers.csv": {
+          "size": 181,
+          "sha256": "1a0455fbf606462b519800a30ee63e71f4fb86196539c30afd66af47d152816b"
+        },
+        "database_description/Airlines.csv": {
+          "size": 3132,
+          "sha256": "21389d23d826ea6ef320d13d33d5254c7bf8c8c2876f98bf8fa2033513d9d506"
+        },
+        "database_description/Airports.csv": {
+          "size": 175,
+          "sha256": "d43e19c7ff7697a4e96db94c464db49bb854185e3564260927c14061369e085d"
+        },
+        "schema.sql": {
+          "size": 1363,
+          "sha256": "2e43d7e3420c66bcbd0963ae5aaba1aca4e1cd9595430f8495bc4d895c65ad5a"
+        }
+      }
+    },
+    "app_store": {
+      "sqlite": "databases/app_store/app_store.sqlite",
+      "sqlite_sha256": "5abf267faa3c2b25f1b23c0a82bca1ca7b65368b84b16be2a6e7228168a681ef",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "app_store.sqlite": {
+          "size": 18018304,
+          "sha256": "5abf267faa3c2b25f1b23c0a82bca1ca7b65368b84b16be2a6e7228168a681ef"
+        },
+        "database_description/googleplaystore.csv": {
+          "size": 1148,
+          "sha256": "d4d2263e7507b369d0901123a7835675a22b4d836cfcd9fd268a3c6ddb0c191f"
+        },
+        "database_description/googleplaystore_user_reviews.csv": {
+          "size": 1047,
+          "sha256": "1437ba6e0d28a1e226277b96a1decfdf1efa3035bb58822ecdbd9c7626bee55b"
+        },
+        "schema.sql": {
+          "size": 536,
+          "sha256": "1b1039d0743a01c17d1aa611c7c896a19b161c6519745193ce736245e180eb57"
+        }
+      }
+    },
+    "authors": {
+      "sqlite": "databases/authors/authors.sqlite",
+      "sqlite_sha256": "72f3c288aab05bcfdeae92dbb419e6d8468f63c7b36813b09ea1be2b9956b72f",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "authors.sqlite": {
+          "size": 616001536,
+          "sha256": "72f3c288aab05bcfdeae92dbb419e6d8468f63c7b36813b09ea1be2b9956b72f"
+        },
+        "database_description/Author.csv": {
+          "size": 277,
+          "sha256": "a97655a0cec5667cd49208534e01e561c744599fc65e58cb6a9f08a992cfe44b"
+        },
+        "database_description/Conference.csv": {
+          "size": 209,
+          "sha256": "a810fb0fb2a5816280a1e97aa964dd500f0e89894f146c50c0d8f826266ba282"
+        },
+        "database_description/Journal.csv": {
+          "size": 203,
+          "sha256": "81a1cb120c947c110942af57b3167f97bf4bebb3d7f0d75a88eb8654a0a5e50f"
+        },
+        "database_description/Paper.csv": {
+          "size": 721,
+          "sha256": "a56b4a0e89fe1a6bb6f8b431f8b4376c78c975237a4482aeb531f80a35b0239d"
+        },
+        "database_description/PaperAuthor.csv": {
+          "size": 440,
+          "sha256": "e2599a7404b3cf9ea9b3e0c0a413d94e53f52e6cb327205133e551cbccc976ed"
+        },
+        "schema.sql": {
+          "size": 1010,
+          "sha256": "1027f958b27d57d1cecd1744684ee498983e4be7edd71ae8c0f81e6b08282f5d"
+        }
+      }
+    },
+    "beer_factory": {
+      "sqlite": "databases/beer_factory/beer_factory.sqlite",
+      "sqlite_sha256": "3cf815ded995e8bec52d59b4763f8229054556f171a4eeb7b53f86535b94bc19",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "beer_factory.sqlite": {
+          "size": 991232,
+          "sha256": "3cf815ded995e8bec52d59b4763f8229054556f171a4eeb7b53f86535b94bc19"
+        },
+        "database_description/customers.csv": {
+          "size": 1045,
+          "sha256": "d1faf7c904f2feadca53429c8cd3713a8bb77a0b13fcaecf6be1a68fe964bc29"
+        },
+        "database_description/geolocation.csv": {
+          "size": 314,
+          "sha256": "0f169b31159e9507a353667c3ffe5fd089a661c4ebe5341823d5e9aff1542055"
+        },
+        "database_description/location.csv": {
+          "size": 393,
+          "sha256": "698450447a9e43e0a1caae41e581fbdfaaeb75e333cff198c6c8485bfd7748b8"
+        },
+        "database_description/rootbeer.csv": {
+          "size": 390,
+          "sha256": "6a9ceb7c24232bf70069e91fd102e9272d34d54bd7f22a1e671bdd2f13d213b3"
+        },
+        "database_description/rootbeerbrand.csv": {
+          "size": 2058,
+          "sha256": "f26e783e35f31a803640d75a3f472a1c990e841a5ff98406fc79e3d7f77af383"
+        },
+        "database_description/rootbeerreview.csv": {
+          "size": 451,
+          "sha256": "5df108772ace3b8f4cc140046a1013f0e00bb562c0723264c02ba30d12cfe450"
+        },
+        "database_description/transaction.csv": {
+          "size": 638,
+          "sha256": "eb9534605beb902f9d829ef51beaae19b8df01ec916a1184d36f0d8e9065f26e"
+        },
+        "schema.sql": {
+          "size": 2757,
+          "sha256": "fe56247e6e7a78c3a24774f4af9a2f619f0fa0739ec113c10378e8baccb55a82"
+        }
+      }
+    },
+    "bike_share_1": {
+      "sqlite": "databases/bike_share_1/bike_share_1.sqlite",
+      "sqlite_sha256": "3d6918cb16405c1a5f483182d5effbe00c6e07d14f950b1843ec28ad8991246b",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "bike_share_1.sqlite": {
+          "size": 5209406464,
+          "sha256": "3d6918cb16405c1a5f483182d5effbe00c6e07d14f950b1843ec28ad8991246b"
+        },
+        "database_description/station.csv": {
+          "size": 537,
+          "sha256": "6bcafca1cd29e145c8d3e6cb4e868b45be3cde9401c6a975241bb423d5824772"
+        },
+        "database_description/status.csv": {
+          "size": 369,
+          "sha256": "122311387639eeb6a5f5ac69a32e21b56dd7c9c3ccaffb2272e4b3abedfe9e7b"
+        },
+        "database_description/trip.csv": {
+          "size": 892,
+          "sha256": "e78cb7cedb6bc26dd89fbf80ef0a23d87d754498fb6a7f035675b8429abe188b"
+        },
+        "database_description/weather.csv": {
+          "size": 2030,
+          "sha256": "8804c43436084a3a20d494fecb64705454a64b7261bcfa4eeb209421a064a32d"
+        },
+        "schema.sql": {
+          "size": 1849,
+          "sha256": "bf44df1c5d775d392fb28e79db70975e68ac133257c02f5854ffbdad79259283"
+        }
+      }
+    },
+    "book_publishing_company": {
+      "sqlite": "databases/book_publishing_company/book_publishing_company.sqlite",
+      "sqlite_sha256": "b493a54214d7b224a6f2b9b22b0f651c98f0c345a91cdec10b94825d4d897f4d",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "book_publishing_company.sqlite": {
+          "size": 184320,
+          "sha256": "b493a54214d7b224a6f2b9b22b0f651c98f0c345a91cdec10b94825d4d897f4d"
+        },
+        "database_description/authors.csv": {
+          "size": 450,
+          "sha256": "d2cfd5f063f2e1e34b2938990362d241fd0472a8976dca7f96ef2ad61d739ec7"
+        },
+        "database_description/discounts.csv": {
+          "size": 452,
+          "sha256": "766997f78922bfa0af6804d8e2b77a2ae7ee271376185e7cb0e8dc43173553d5"
+        },
+        "database_description/employee.csv": {
+          "size": 491,
+          "sha256": "4a26b9683cc3d4ff362a0dd00133dfc07d0c54ef35205cc29fd84b9a475f2435"
+        },
+        "database_description/jobs.csv": {
+          "size": 412,
+          "sha256": "253101215fd30ced017fbd7aa5b841881e5a8c27b96d369a96ec76a7b999a27a"
+        },
+        "database_description/pub_info.csv": {
+          "size": 249,
+          "sha256": "f395c52a16f79425f5fb6ca5ab8be97185e1fd1ae0ade90e1c0ee664ffd8ab8b"
+        },
+        "database_description/publishers.csv": {
+          "size": 272,
+          "sha256": "b44075208e89df122fd4b18807fb4299587a0cf07f031458a65f2e59b59a9727"
+        },
+        "database_description/roysched.csv": {
+          "size": 238,
+          "sha256": "c5aa3d9e18293a77169656c0805d9f38aa35fe12d2b7e0a122e1b1bd17b83c40"
+        },
+        "database_description/sales.csv": {
+          "size": 370,
+          "sha256": "92fe85d56ce210e2ff1892348574af0bb00bcd6e2c1f8f605732fb819125b0a6"
+        },
+        "database_description/stores.csv": {
+          "size": 265,
+          "sha256": "fee3c44a8cf19c863583c4a53f27459b3db0f42e5908d2f8987c1314c125a571"
+        },
+        "database_description/titleauthor.csv": {
+          "size": 230,
+          "sha256": "45b4b060ba91f9f409557756228d3ab89aa81b2494a6ab4f7b6890672bf678be"
+        },
+        "database_description/titles.csv": {
+          "size": 523,
+          "sha256": "44e913c9cb85409324d19937e37180734b6b6d38c240dc48468e8db6ccb07e81"
+        },
+        "schema.sql": {
+          "size": 3159,
+          "sha256": "683ff645722277b859e145e60e9fbbd4f4600461278f705a6a92befd5b57c850"
+        }
+      }
+    },
+    "books": {
+      "sqlite": "databases/books/books.sqlite",
+      "sqlite_sha256": "8b34bb9752cb1550a622945e1b814b5978cd9435a00ab037c2758b552a7f856e",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "books.sqlite": {
+          "size": 4337664,
+          "sha256": "8b34bb9752cb1550a622945e1b814b5978cd9435a00ab037c2758b552a7f856e"
+        },
+        "database_description/address.csv": {
+          "size": 923,
+          "sha256": "f695956c7b598feacad9a5c326b63ba156528ff989eb683003723ba3a76c406e"
+        },
+        "database_description/address_status.csv": {
+          "size": 318,
+          "sha256": "f144d6be5f6963005fed7a42725e883ee3c1d9b1919d04fd8086e64c4aa13281"
+        },
+        "database_description/author.csv": {
+          "size": 200,
+          "sha256": "f340615db76b89f243fdf651a85c43bae42271100d8d30dd71bdc2de3711b967"
+        },
+        "database_description/book.csv": {
+          "size": 1262,
+          "sha256": "fd24e55777f55c3cac17ba59ef44f752865e04ccd8e080431fb374e28bc17dbd"
+        },
+        "database_description/book_author.csv": {
+          "size": 314,
+          "sha256": "8d5f1040ccb8c4273319e1bb5250f80001bb791dc38bb467e7704b111facd82a"
+        },
+        "database_description/book_language.csv": {
+          "size": 652,
+          "sha256": "8f004174d751a5dad8d3bdce82def9baed9174201d871133e50df6dbd05ff1b4"
+        },
+        "database_description/country.csv": {
+          "size": 199,
+          "sha256": "64c44fa5eba2c31d9e4ba8af4d425a26dc540f73b3a8133438fd4a71d8785f93"
+        },
+        "database_description/cust_order.csv": {
+          "size": 657,
+          "sha256": "a04942ce14439e7807e829323864dc9c8991c5d60e1ddf9dc01071032ada8969"
+        },
+        "database_description/customer.csv": {
+          "size": 415,
+          "sha256": "1a06224e5ef37520349bc73a142c89a9d3fbdc1783e1af41df61f30411a731cc"
+        },
+        "database_description/customer_address.csv": {
+          "size": 561,
+          "sha256": "874598c507d3b2288989aa56387d1fd62bcd9b4525ef21cd21b6b817a858f37d"
+        },
+        "database_description/order_history.csv": {
+          "size": 529,
+          "sha256": "267fa9fcf4f196c77bf4ee6bf133af66eb4744d12254d7b6ab08afe155468637"
+        },
+        "database_description/order_line.csv": {
+          "size": 583,
+          "sha256": "37dbdc7509c4d12de0aecea3bbff087824d26a7193455042f93f417d0de1c5bc"
+        },
+        "database_description/order_status.csv": {
+          "size": 345,
+          "sha256": "2621425f2cc28464a1124feb600a7a3e8aa98a16b4777bf4a1e3657d1b855f96"
+        },
+        "database_description/publisher.csv": {
+          "size": 218,
+          "sha256": "2b68152382067793b92a225c5d47904f70a309fb604cff4eba36cf09afb1cf05"
+        },
+        "database_description/shipping_method.csv": {
+          "size": 669,
+          "sha256": "f1ded5ba9f6678f64f1d010817b98b55e3f29a205415b74fc64632787de43dec"
+        },
+        "schema.sql": {
+          "size": 2813,
+          "sha256": "c879e891afc46ff4a0f5119273787b103ee565e596d681898450f9fd30d30ec5"
+        }
+      }
+    },
+    "car_retails": {
+      "sqlite": "databases/car_retails/car_retails.sqlite",
+      "sqlite_sha256": "a5c434b67cd62c8e35721dfb462405b8750fee684e9d005f79bcc23bacdb1bf5",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "car_retails.sqlite": {
+          "size": 487424,
+          "sha256": "a5c434b67cd62c8e35721dfb462405b8750fee684e9d005f79bcc23bacdb1bf5"
+        },
+        "database_description/customers.csv": {
+          "size": 747,
+          "sha256": "dead660bdfd752baa4ffa662f1bb146b4ad2e8864aabf400188ed6d7e98b45de"
+        },
+        "database_description/employees.csv": {
+          "size": 584,
+          "sha256": "036d83bc94171d5fc97067e794de548abff238bc354e7b993d985de19ca6c749"
+        },
+        "database_description/offices.csv": {
+          "size": 439,
+          "sha256": "9765153642db95204f19cad3aabca3287e14b93a9b5ec4e493ec877d1c02cbb7"
+        },
+        "database_description/orderdetails.csv": {
+          "size": 411,
+          "sha256": "8edde78d6d1f690239b7640b2069eb88c23ed0163767ca7a58b7c82793ab83bf"
+        },
+        "database_description/orders.csv": {
+          "size": 392,
+          "sha256": "4e179dcb4b72ab9815ddc6d307e6ba24b150cf3387d27a162e19123488b9262f"
+        },
+        "database_description/payments.csv": {
+          "size": 250,
+          "sha256": "1c995caba3f21862e9bf5244b244ea67210b1041d0f5bee5a9b70fc688496f76"
+        },
+        "database_description/productlines.csv": {
+          "size": 272,
+          "sha256": "42d16ae2ac13e74b361d5c48f44acdaad7bdd8928a8fa1daabf1fd26f58fe713"
+        },
+        "database_description/products.csv": {
+          "size": 650,
+          "sha256": "74f2094d2ab000271296873bcdf919f3cdbe070e21bb8e348987de8e2462afc5"
+        },
+        "schema.sql": {
+          "size": 3034,
+          "sha256": "97a32904cedb74b8d49310466e9e17dc3b224bde7799c814259279f6073edc7f"
+        }
+      }
+    },
+    "cars": {
+      "sqlite": "databases/cars/cars.sqlite",
+      "sqlite_sha256": "0338e4d6f3c7bb90748b6a1971c0d18f301166b77f2ca9984c197a0f20d7f67e",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "cars.sqlite": {
+          "size": 135168,
+          "sha256": "0338e4d6f3c7bb90748b6a1971c0d18f301166b77f2ca9984c197a0f20d7f67e"
+        },
+        "database_description/country.csv": {
+          "size": 189,
+          "sha256": "4bd120394522108f8c62f2a3dc72ef0e81b59cf5fd24c4d4c4a14d99c0762c76"
+        },
+        "database_description/data.csv": {
+          "size": 1101,
+          "sha256": "676d71a9eb535530d6af8cb05b91c2133f33f7b3dfa94d6299274fdcbd07a673"
+        },
+        "database_description/price.csv": {
+          "size": 157,
+          "sha256": "36bb45c44adcc1423db245a0cc41b8df63cc1ed22b997ad6693f4795297790f5"
+        },
+        "database_description/production.csv": {
+          "size": 293,
+          "sha256": "b35f98ca068d595cd4e3104408bf7c3f2c0d5a432e95af766b1d8ac6a9be7808"
+        },
+        "schema.sql": {
+          "size": 754,
+          "sha256": "605c784ea109e6f9df3904884701a97f29b246e963b6f07caefd7880025921c6"
+        }
+      }
+    },
+    "chicago_crime": {
+      "sqlite": "databases/chicago_crime/chicago_crime.sqlite",
+      "sqlite_sha256": "dfd081c54e79be5e980d16c8f0dd8403a82946073f2f061936fa18fb8ad69161",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "chicago_crime.sqlite": {
+          "size": 66723840,
+          "sha256": "dfd081c54e79be5e980d16c8f0dd8403a82946073f2f061936fa18fb8ad69161"
+        },
+        "database_description/Community_Area.csv": {
+          "size": 294,
+          "sha256": "37ea1f0e9d143e8347d419b68287e7e6ac1e8d43d824a87714529e556a596b46"
+        },
+        "database_description/Crime.csv": {
+          "size": 1904,
+          "sha256": "0b2fe7b84beb838d56400cc93d8082f7ec25675526589226aafc46a1455cd9e8"
+        },
+        "database_description/District.csv": {
+          "size": 1021,
+          "sha256": "4b910385f4676298746943a47232d5461488528fd6da90bb1bb3fcdc4897b3f1"
+        },
+        "database_description/FBI_Code.csv": {
+          "size": 416,
+          "sha256": "78f7066afef8d7748bbdc4e926fdb78fc0a92e4645584f52bbf6e16ac9239e35"
+        },
+        "database_description/IUCR.csv": {
+          "size": 747,
+          "sha256": "b2a4c09f1cde6c505480e413e1099aa7988c7a4398878c80ff681460cdc0e8e6"
+        },
+        "database_description/Neighborhood.csv": {
+          "size": 293,
+          "sha256": "96a7b6d3ae388df1c2b4fd6f4c9506754f727d069860c9fd86508b8823d95fe0"
+        },
+        "database_description/Ward.csv": {
+          "size": 449,
+          "sha256": "1334db469b3dd8baae897f4dafc04c5f32334bd402a6fbcaedf835d1a4a1541d"
+        },
+        "schema.sql": {
+          "size": 2315,
+          "sha256": "f92f4544ed9f60701d2a3697dec12f316d9c4c8a2510ece6783e2d7e385ac8bc"
+        }
+      }
+    },
+    "citeseer": {
+      "sqlite": "databases/citeseer/citeseer.sqlite",
+      "sqlite_sha256": "2590117d0545f92aec1651f1bc063bd5897755eaadfd56aaf0c105a81e616e32",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "citeseer.sqlite": {
+          "size": 7430144,
+          "sha256": "2590117d0545f92aec1651f1bc063bd5897755eaadfd56aaf0c105a81e616e32"
+        },
+        "database_description/cites.csv": {
+          "size": 356,
+          "sha256": "aab0c5e32cae36215846a348596b74e4bd13c4d89b68f8d9df5c6fa5bca4262a"
+        },
+        "database_description/content.csv": {
+          "size": 309,
+          "sha256": "63c17e45c21718c38bf5265e70f195a28947962deb7d6351aa7f63c6027a4418"
+        },
+        "database_description/paper.csv": {
+          "size": 197,
+          "sha256": "4a9edbb160b18a185d5f8cc81f684f7a8d7863f57a809f2864ba67a4d1546083"
+        },
+        "schema.sql": {
+          "size": 438,
+          "sha256": "7b71ee7873498e1dd7cd1b8120b0dd872ca231e1d22673d054d495c5a2924d1d"
+        }
+      }
+    },
+    "codebase_comments": {
+      "sqlite": "databases/codebase_comments/codebase_comments.sqlite",
+      "sqlite_sha256": "e4b25e8c72a79cc4142deab8c81c0c6bfd1294ae7014d518d55b7a3e8faff0a8",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "codebase_comments.sqlite": {
+          "size": 4497768448,
+          "sha256": "e4b25e8c72a79cc4142deab8c81c0c6bfd1294ae7014d518d55b7a3e8faff0a8"
+        },
+        "database_description/Method.csv": {
+          "size": 805,
+          "sha256": "6a39a3647f692b2cb7eee428138fa2d3c45949ca70253d8828eda65bbab1af1c"
+        },
+        "database_description/MethodParameter.csv": {
+          "size": 351,
+          "sha256": "c3a33cc997e198024eff864a891b13238fc000b0aab6397447b0cb4e96732718"
+        },
+        "database_description/Repo.csv": {
+          "size": 430,
+          "sha256": "1a59147bc269f5cb505f14100e6e9381a1c9a9b76251cb00ffbcb28cd2d35b84"
+        },
+        "database_description/Solution.csv": {
+          "size": 522,
+          "sha256": "cb89e626fde0ce1caa6c802d6b19a21ce279cea0ad2287348b6c56a72ceee8ea"
+        },
+        "schema.sql": {
+          "size": 943,
+          "sha256": "3d312dc3b90abaeb64653d32ab109fe402034562679b7bcfb65f70c3cdf541b1"
+        }
+      }
+    },
+    "coinmarketcap": {
+      "sqlite": "databases/coinmarketcap/coinmarketcap.sqlite",
+      "sqlite_sha256": "ff179a460968f85bc7b0836a50d6c3dd3e5002be7990fb9e2bfa88213803a0f2",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "coinmarketcap.sqlite": {
+          "size": 1508139008,
+          "sha256": "ff179a460968f85bc7b0836a50d6c3dd3e5002be7990fb9e2bfa88213803a0f2"
+        },
+        "database_description/Coins.csv": {
+          "size": 957,
+          "sha256": "2efad510b325ba64b0f7db8b598f7c81ded23f7a1ae184f99aa7977043d16f55"
+        },
+        "database_description/Historical.csv": {
+          "size": 2555,
+          "sha256": "028cafcb64b947db935b668468120c472732ed5a63618de465028944d9e9deb6"
+        },
+        "schema.sql": {
+          "size": 1008,
+          "sha256": "34c2ec8bcd9479c8ed14550fe4d0c25296c45425005f336770627c8613bf4b9f"
+        }
+      }
+    },
+    "college_completion": {
+      "sqlite": "databases/college_completion/college_completion.sqlite",
+      "sqlite_sha256": "f60afb45836644ef4d6311882afd985e3d2320ee26a097fe5a706f880df6507e",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "college_completion.sqlite": {
+          "size": 71217152,
+          "sha256": "f60afb45836644ef4d6311882afd985e3d2320ee26a097fe5a706f880df6507e"
+        },
+        "database_description/institution_details.csv": {
+          "size": 8799,
+          "sha256": "cb2d4ba3750de6a449e31ee90187d070a6b7fc88338ac6913889abd818563b28"
+        },
+        "database_description/institution_grads.csv": {
+          "size": 1368,
+          "sha256": "31c75701c9ea748ec849711ec28da9d56ed60eed45670afe061d52dfe032ab70"
+        },
+        "database_description/state_sector_details.csv": {
+          "size": 1390,
+          "sha256": "730a01ffcfe56c0cd7a4710d49688f4aed7975254630a08be79853615932f2ee"
+        },
+        "database_description/state_sector_grads.csv": {
+          "size": 1742,
+          "sha256": "544a7c4ec5cfa8abdd2d652c0f8b3af8a86c65e3c11f4adc5021c9448c4c47c5"
+        },
+        "schema.sql": {
+          "size": 4602,
+          "sha256": "6a4baee3f3c9f0c956e44a30f142e6d88a43b696c9e2415eba770a42547e61e4"
+        }
+      }
+    },
+    "computer_student": {
+      "sqlite": "databases/computer_student/computer_student.sqlite",
+      "sqlite_sha256": "617669575dff24ed08efacf95e05bb53347f2d895f053faa2dcbcd047b27a513",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "computer_student.sqlite": {
+          "size": 45056,
+          "sha256": "617669575dff24ed08efacf95e05bb53347f2d895f053faa2dcbcd047b27a513"
+        },
+        "database_description/advisedBy.csv": {
+          "size": 214,
+          "sha256": "f5993be22c9d5f9dedcb370d664d1d7a6f8572c3f2d8b1dc69651eb3de22f7ab"
+        },
+        "database_description/course.csv": {
+          "size": 379,
+          "sha256": "8d4a419ff189870720356109404f1550dd9c84b54e79d46688fcf7ccdd6ac8b4"
+        },
+        "database_description/person.csv": {
+          "size": 852,
+          "sha256": "a62f13016c4c3ea346940c7a219ca8fdb2c5f3a4da4c71cb48d41b9de418fcca"
+        },
+        "database_description/taughtBy.csv": {
+          "size": 235,
+          "sha256": "2904c66138d3108b47ad74c439530f644b65c87efcdba4dde50dd36cea9b9042"
+        },
+        "schema.sql": {
+          "size": 834,
+          "sha256": "74e0b08977fc65cb722a7ee55a98e4411556399ca2787813bcf368a2cc1c9799"
+        }
+      }
+    },
+    "cookbook": {
+      "sqlite": "databases/cookbook/cookbook.sqlite",
+      "sqlite_sha256": "bff5b9b84f633be89f7954eb4067e246f4ba7441ad4ffb33374ca8a8efe206da",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "cookbook.sqlite": {
+          "size": 1220608,
+          "sha256": "bff5b9b84f633be89f7954eb4067e246f4ba7441ad4ffb33374ca8a8efe206da"
+        },
+        "database_description/Ingredient.csv": {
+          "size": 296,
+          "sha256": "00ce499079edfe90c8c0fa43593e5a83c342cad2b75b6907b26c7bccc7f13fe3"
+        },
+        "database_description/Nutrition.csv": {
+          "size": 2464,
+          "sha256": "4a3095b375113a2d6eaeed01332010e68f70e7461accf5e810dab965d19a1bc7"
+        },
+        "database_description/Quantity.csv": {
+          "size": 691,
+          "sha256": "9cbe7bbad157fa1706c7351bea772b1d1bd6c4112b4f2e9832eeddbb6413691a"
+        },
+        "database_description/Recipe.csv": {
+          "size": 863,
+          "sha256": "cfecc09795b876fdda9f23638851e60dfcc4eeb8c91b32bcfe3cd8ed09c19afc"
+        },
+        "schema.sql": {
+          "size": 1381,
+          "sha256": "9d1166b6c9078be6afcc46bbb6f88cb98bae19854bbcf7546ea551fb431c3614"
+        }
+      }
+    },
+    "craftbeer": {
+      "sqlite": "databases/craftbeer/craftbeer.sqlite",
+      "sqlite_sha256": "127bad8fbd45772d66f81aa3935e5b957eaeccce104ec3e933ff156efea168ea",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "craftbeer.sqlite": {
+          "size": 442368,
+          "sha256": "127bad8fbd45772d66f81aa3935e5b957eaeccce104ec3e933ff156efea168ea"
+        },
+        "database_description/Beers.csv": {
+          "size": 780,
+          "sha256": "61ae7fe324116f3bdfb3fee6736a32688b034f168cb857fbde9cb5ef3ce8efa2"
+        },
+        "database_description/Breweries.csv": {
+          "size": 204,
+          "sha256": "05aa74919eeab25245bb91551e87e9374eafd3f76cb6f550c030cf6db3ee95bc"
+        },
+        "schema.sql": {
+          "size": 503,
+          "sha256": "4a25da4206cee1fdaadc46091b87aa522f191b0c145bb530041f3026c85bd7f4"
+        }
+      }
+    },
+    "cs_semester": {
+      "sqlite": "databases/cs_semester/cs_semester.sqlite",
+      "sqlite_sha256": "c6b199692b7169678682ad9e327762d0a0cafff1ac8f3d61505c7b2fed28b5eb",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "cs_semester.sqlite": {
+          "size": 36864,
+          "sha256": "c6b199692b7169678682ad9e327762d0a0cafff1ac8f3d61505c7b2fed28b5eb"
+        },
+        "database_description/RA.csv": {
+          "size": 753,
+          "sha256": "68401fdfc13c132cb221736fc0a78bafeca1d1a6d6f56b5a5ffeebbcabb6094b"
+        },
+        "database_description/course.csv": {
+          "size": 400,
+          "sha256": "2d608e3ccf20d0cee304318df5051c6e8189bcf313ddcd53f9be41cf2479d4b2"
+        },
+        "database_description/prof.csv": {
+          "size": 757,
+          "sha256": "eecee2b6cfef55a3da8945bf65562d5a0bb877637f85153b6d4bc8b1a0c7ffe6"
+        },
+        "database_description/registration.csv": {
+          "size": 545,
+          "sha256": "84e75d546d6d4cbcf8a0512501585cebba7d9abd102f4ccb660344921f5ac3be"
+        },
+        "database_description/student.csv": {
+          "size": 774,
+          "sha256": "0752a3cf62f04a0fd3d6294a01d840200dfe855dfdf821f16763e4538b54a8eb"
+        },
+        "schema.sql": {
+          "size": 1245,
+          "sha256": "2bfe8bf6479919798a683061109726675b2055f03adc679f1c36e9e557a6138a"
+        }
+      }
+    },
+    "disney": {
+      "sqlite": "databases/disney/disney.sqlite",
+      "sqlite_sha256": "0356fc508607fa20da3c94dc785705f05a4b8a9455bb4ac02fb1271fe3bd5c25",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/characters.csv": {
+          "size": 438,
+          "sha256": "38fdd0ddfdc4a356ad68a48ef545075f674fe596ef7b3fb35ac9ac9200ee0be7"
+        },
+        "database_description/director.csv": {
+          "size": 243,
+          "sha256": "6e5fbb12c4239f5e8b20bfce1844dd1b36acc83389e30fa3444c43446d98a916"
+        },
+        "database_description/movies_total_gross.csv": {
+          "size": 1248,
+          "sha256": "b841f61da02a7e65c203a79e38a55b43e37bd751e68f3d4ae909e8f49082420b"
+        },
+        "database_description/revenue.csv": {
+          "size": 653,
+          "sha256": "4428b0cde8f027ec0f50c3f323bfe92989e71fe978ead4ec3a2e4a09d3348928"
+        },
+        "database_description/voice-actors.csv": {
+          "size": 218,
+          "sha256": "746869eaed16953a0364fc7055dff796c28fc8b9cb0d7dd586ff77e941bdb4c1"
+        },
+        "disney.sqlite": {
+          "size": 258048,
+          "sha256": "0356fc508607fa20da3c94dc785705f05a4b8a9455bb4ac02fb1271fe3bd5c25"
+        },
+        "schema.sql": {
+          "size": 1286,
+          "sha256": "d2ee0869c5e2fe39f22e075403e4ba0c2b491585baabb0e381c28ca72ab4a9d9"
+        }
+      }
+    },
+    "donor": {
+      "sqlite": "databases/donor/donor.sqlite",
+      "sqlite_sha256": "b7012d018662e149011e4e010563ecfe7d2a7472ab2d29524fea886f81a97e35",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/donations.csv": {
+          "size": 2898,
+          "sha256": "88ccd39432504e0998efadfe8adfbd2a44fd3b73e65b0415d56eda0f92e2a419"
+        },
+        "database_description/essays.csv": {
+          "size": 427,
+          "sha256": "909a125fcb7970ea6513c7007bc611de51ebf3b649bf88c5eecb84bcc0432186"
+        },
+        "database_description/projects.csv": {
+          "size": 3825,
+          "sha256": "f42ecee95f37f40d9756f5de433a0eccaa7cf23dca5972c39b2d94cac27cdd91"
+        },
+        "database_description/resources.csv": {
+          "size": 647,
+          "sha256": "cb470978c061f83252966291aca212cf7fd87f89f720fb8a6a355562ec1841a4"
+        },
+        "donor.sqlite": {
+          "size": 4497768448,
+          "sha256": "b7012d018662e149011e4e010563ecfe7d2a7472ab2d29524fea886f81a97e35"
+        },
+        "schema.sql": {
+          "size": 3620,
+          "sha256": "b80fcbdd8751d1225442d7844dc24b9da3f3a0510735fc52ccacdcbafc06e9d2"
+        }
+      }
+    },
+    "european_football_1": {
+      "sqlite": "databases/european_football_1/european_football_1.sqlite",
+      "sqlite_sha256": "1a7c2e8e0868a3c61f0cf6dc936483b31e05d86226400273280a5975c5fc99d5",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/divisions.csv": {
+          "size": 184,
+          "sha256": "2d99982716ec135eed49add0941860d5b43a20b3ddb45cdbdac8ce7f35404f81"
+        },
+        "database_description/matchs.csv": {
+          "size": 647,
+          "sha256": "3c4d328c3152cc2b3139be661a96c072001fcedc577bc2591fcf795551612d51"
+        },
+        "european_football_1.sqlite": {
+          "size": 11907072,
+          "sha256": "1a7c2e8e0868a3c61f0cf6dc936483b31e05d86226400273280a5975c5fc99d5"
+        },
+        "schema.sql": {
+          "size": 352,
+          "sha256": "9f3e7114e7e5fde4a0d5ca418cda38e5e27ed8562e8813e5883578cd339460b1"
+        }
+      }
+    },
+    "food_inspection": {
+      "sqlite": "databases/food_inspection/food_inspection.sqlite",
+      "sqlite_sha256": "c76a6576ba7fe150e12b64a9eefa0ad418b10449f771f91830a87319e34f64c1",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/businesses.csv": {
+          "size": 1122,
+          "sha256": "1d72a99cb4507341a0e0892dc5ec33d6075073c3412f7151ac61291bf947cdc5"
+        },
+        "database_description/inspections.csv": {
+          "size": 377,
+          "sha256": "f4feef39b80464ba2a9f7ba32b508da3826cf6618c85bd3427f12537696d371b"
+        },
+        "database_description/violations.csv": {
+          "size": 480,
+          "sha256": "7851736d18b01a66ea807d0c877218538ca993acd09be03b23b7110ca89b2316"
+        },
+        "food_inspection.sqlite": {
+          "size": 5021696,
+          "sha256": "c76a6576ba7fe150e12b64a9eefa0ad418b10449f771f91830a87319e34f64c1"
+        },
+        "schema.sql": {
+          "size": 1077,
+          "sha256": "7580c297814bc0b02ecd54000df18511a4dbae7512ca86677e01e91cacfccf30"
+        }
+      }
+    },
+    "food_inspection_2": {
+      "sqlite": "databases/food_inspection_2/food_inspection_2.sqlite",
+      "sqlite_sha256": "f07515ff7c40c1944b35858fee8a5b6c19a6df2a46699fff853b1ce29299df65",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/employee.csv": {
+          "size": 827,
+          "sha256": "385f86d5d7485cc7d11b86b9df7c33634cb37cdb5bbd27ee7d9349555b7d514e"
+        },
+        "database_description/establishment.csv": {
+          "size": 1664,
+          "sha256": "b7739187cf9aa3701e7ea625351a5bac9ad6edd2b6f93902d3c3d45a436f1964"
+        },
+        "database_description/inspection.csv": {
+          "size": 1034,
+          "sha256": "3065bedb4af67dd72f4ef41ceb1a61e40257a604622dbe2ffae630ef82d15711"
+        },
+        "database_description/inspection_point.csv": {
+          "size": 626,
+          "sha256": "f82f7c4a2d82809aeac108c4e36e6b09bb495e6aed995a87de7b84ef47640da9"
+        },
+        "database_description/violation.csv": {
+          "size": 433,
+          "sha256": "7b4896931879c94b1f6d529f25ac69dd5d7e66d3c17e447902e06b8e1ea9370b"
+        },
+        "food_inspection_2.sqlite": {
+          "size": 216940544,
+          "sha256": "f07515ff7c40c1944b35858fee8a5b6c19a6df2a46699fff853b1ce29299df65"
+        },
+        "schema.sql": {
+          "size": 1690,
+          "sha256": "1d310c4a4190f0b7837a468b410e70db8528061d4baeb3ae3883bcbe63ef4c31"
+        }
+      }
+    },
+    "genes": {
+      "sqlite": "databases/genes/genes.sqlite",
+      "sqlite_sha256": "726f142a9281a90cb36a6969b08be51d03a7ba2a58d30dfa02bdb766993fe6b5",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/Classification.csv": {
+          "size": 170,
+          "sha256": "500f25cedc9f0ea21c3bf90d5e5fe3e4d62467a7048aabe32556c2322a61a006"
+        },
+        "database_description/Genes.csv": {
+          "size": 369,
+          "sha256": "80a9775c43c662fe2293f5729923ddfc13a1d5b89ddb01daf78b6c06bc3db640"
+        },
+        "database_description/Interactions.csv": {
+          "size": 513,
+          "sha256": "75fb9e266dd8f198d1fc651f45998d5b9542ecde83d63261b4ee671a66d13757"
+        },
+        "genes.sqlite": {
+          "size": 1527808,
+          "sha256": "726f142a9281a90cb36a6969b08be51d03a7ba2a58d30dfa02bdb766993fe6b5"
+        },
+        "schema.sql": {
+          "size": 986,
+          "sha256": "7ed853b93d816fa4627baff5e05d265b8ea0bbbff77fb0a9376067f7e175757f"
+        }
+      }
+    },
+    "hockey": {
+      "sqlite": "databases/hockey/hockey.sqlite",
+      "sqlite_sha256": "2987cba3921e2544fcd4603eccf5ff97b17f63103d8feb6fb908d55eb5bd9ba2",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/AwardsCoaches.csv": {
+          "size": 262,
+          "sha256": "b5477ad19443ac7ed32e618e99ca165ff33bedce7eb01ce5257712687b9085f0"
+        },
+        "database_description/AwardsMisc.csv": {
+          "size": 371,
+          "sha256": "b0bb5e5fc1eeaf6f9421927a48dfdfdbf7d5c88523402b728d61896d768a2e49"
+        },
+        "database_description/AwardsPlayers.csv": {
+          "size": 541,
+          "sha256": "348b83c2cbc9af6e31bf314880ac3a61b5077c9e689499e3ca53377390982a50"
+        },
+        "database_description/Coaches.csv": {
+          "size": 827,
+          "sha256": "929055518114a23925f2673b1acecc5aaf9f589f8b13c350742df9132b57a7f5"
+        },
+        "database_description/CombinedShutouts.csv": {
+          "size": 532,
+          "sha256": "92e864f4538a82fe1fd5acbc9f622d0f91cf06c3a2409b4d80342c1832804163"
+        },
+        "database_description/Goalies.csv": {
+          "size": 2498,
+          "sha256": "dfc912a32bf38364cd6ac2ce0f67296423a79f247d1c1962fd551f760c142b90"
+        },
+        "database_description/GoaliesSC.csv": {
+          "size": 842,
+          "sha256": "3f8518981b93be2272869e9c832e41d938388d4b994502d746ea5b19ef3a24fc"
+        },
+        "database_description/GoaliesShootout.csv": {
+          "size": 618,
+          "sha256": "2b83ac4c07fb60a0eedb8d047ea347437d556974a6da14e5126b2ea566cb0ef9"
+        },
+        "database_description/HOF.csv": {
+          "size": 207,
+          "sha256": "c974387f0affa824c17a43b59fea920b1cea6b61a8d93ddce66844c6aec29d1e"
+        },
+        "database_description/Master.csv": {
+          "size": 2173,
+          "sha256": "7369914b3d1cbf5ae8823cccc4d504937234234fc8c201a03b935edf92410165"
+        },
+        "database_description/Scoring.csv": {
+          "size": 3209,
+          "sha256": "a848216947a965c206d5c974eb13e36ff44abac792e59df7952ff27e5957a1fd"
+        },
+        "database_description/ScoringSC.csv": {
+          "size": 494,
+          "sha256": "d4965240405602b6c07279f67ad8dc2495640ff71477e36e0b7754add4714ee2"
+        },
+        "database_description/ScoringShootout.csv": {
+          "size": 385,
+          "sha256": "c82a22a1848a791c14a20e32b4a9809675cf0b001872d65a8c06b6a232c3febd"
+        },
+        "database_description/ScoringSup.csv": {
+          "size": 270,
+          "sha256": "fa94c2868a6e02f5623b1e9e4b89866c85a0cf13021a9b57c42372835a54e3e5"
+        },
+        "database_description/SeriesPost.csv": {
+          "size": 684,
+          "sha256": "27b1c0d4ba0b1d411730a9e0233dd0e7fbf62488aa5b381ef46d7e5e218412dd"
+        },
+        "database_description/TeamSplits.csv": {
+          "size": 1903,
+          "sha256": "107626be4d93cd595ddc342befa50e630e540efac3839e4757f23b5edc89167d"
+        },
+        "database_description/TeamVsTeam.csv": {
+          "size": 315,
+          "sha256": "ea068621aa4c1f3c7595bc7a4bd41376422ae2547666132356ae822d538c06ab"
+        },
+        "database_description/Teams.csv": {
+          "size": 1491,
+          "sha256": "ab7f1ff03dfdfdb3ba4ebc2e3ea94bfb428d238d22fcf7405948014f27e268ab"
+        },
+        "database_description/TeamsHalf.csv": {
+          "size": 425,
+          "sha256": "004ced6fc834d77308edfb626df62f6772ba249374c7f51920c95c145a673669"
+        },
+        "database_description/TeamsPost.csv": {
+          "size": 768,
+          "sha256": "1d8d2eaad1da1122a0a56773f295e5c5ba229c5394dbbe85489b80d2f4bc8808"
+        },
+        "database_description/TeamsSC.csv": {
+          "size": 378,
+          "sha256": "0c57367711af7e1872fc0ee6ac77e31441718b2dcc5691d12adcdc845bd4e8d4"
+        },
+        "database_description/abbrev.csv": {
+          "size": 184,
+          "sha256": "7ce77b5ca579d9ebc1d084871f607d3c3609b37e77e77883563f07f19b897fe2"
+        },
+        "hockey.sqlite": {
+          "size": 6893568,
+          "sha256": "2987cba3921e2544fcd4603eccf5ff97b17f63103d8feb6fb908d55eb5bd9ba2"
+        },
+        "schema.sql": {
+          "size": 10195,
+          "sha256": "efd54de5a3fa20638a3fc1ea054c8d601b11397f6eb1ff7729afe6e2f801c091"
+        }
+      }
+    },
+    "human_resources": {
+      "sqlite": "databases/human_resources/human_resources.sqlite",
+      "sqlite_sha256": "9cc6021a63b07908765954f922f86c4f335706a54b956e7c401f8f0c23aaa6f2",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/employee.csv": {
+          "size": 631,
+          "sha256": "683a50aaa4ea8d38145ed206735a1bdf775c673a8665bd4d9eb99db507e6d2ba"
+        },
+        "database_description/location.csv": {
+          "size": 409,
+          "sha256": "6066062b03e675bf06e709a3f1d82fb32b940e972b38997dffbeb1be5fb7c937"
+        },
+        "database_description/position.csv": {
+          "size": 484,
+          "sha256": "a1e0eaad64b5b7007ea07bde827a8554ebe85f38459752042a1216096dd91d58"
+        },
+        "human_resources.sqlite": {
+          "size": 28672,
+          "sha256": "9cc6021a63b07908765954f922f86c4f335706a54b956e7c401f8f0c23aaa6f2"
+        },
+        "schema.sql": {
+          "size": 827,
+          "sha256": "58a52403a76f7b8b9c5888fba97e5defa21fe346fcc116fc151fce41027d8daf"
+        }
+      }
+    },
+    "ice_hockey_draft": {
+      "sqlite": "databases/ice_hockey_draft/ice_hockey_draft.sqlite",
+      "sqlite_sha256": "4b297d4b7f8c0ff3b751a4017c4d2355aa8eeb11159cf258600995a56f53bf18",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/PlayerInfo.csv": {
+          "size": 2119,
+          "sha256": "582137850e3d029d5926da2521462f3707d1d1dad71cf17fdc4f907d22ee395f"
+        },
+        "database_description/SeasonStatus.csv": {
+          "size": 735,
+          "sha256": "74b14b9b083292a8b005fab5a100a721e72ea183e0f745852ae082a306241021"
+        },
+        "database_description/height_info.csv": {
+          "size": 264,
+          "sha256": "e1e1cafd7e8700afc3ddf4ce7b3c56c61580deb1353d280392aa582b139f8e0d"
+        },
+        "database_description/weight_info.csv": {
+          "size": 248,
+          "sha256": "5e54d1582e84a098dceeceb837f471e09c9375ff19ecc720d0bdd8e10ab2c312"
+        },
+        "ice_hockey_draft.sqlite": {
+          "size": 1028096,
+          "sha256": "4b297d4b7f8c0ff3b751a4017c4d2355aa8eeb11159cf258600995a56f53bf18"
+        },
+        "schema.sql": {
+          "size": 1362,
+          "sha256": "1fa26e069136dd41beb5af1e73d3af9066772c624a31377a3fa4a4ee4f28f808"
+        }
+      }
+    },
+    "image_and_language": {
+      "sqlite": "databases/image_and_language/image_and_language.sqlite",
+      "sqlite_sha256": "e2fde5486e977b4fde2097bbfbb789be5950753872a3707956b946c92080d0f1",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/ATT_CLASSES.csv": {
+          "size": 227,
+          "sha256": "ad11f531600be5efeca9a11d4c054d2927a5dc2e709cfce90a32ced5a1af89d8"
+        },
+        "database_description/IMG_OBJ.csv": {
+          "size": 501,
+          "sha256": "d289b58bc22c185df4aa21c969501fd32bc793a70b98947b4400e61a19440e50"
+        },
+        "database_description/IMG_OBJ_ATT.csv": {
+          "size": 613,
+          "sha256": "573dbbd32573fedcd1dc0f57989c7b5c593035f2365cd0dae250093c71f6bebd"
+        },
+        "database_description/IMG_REL.csv": {
+          "size": 607,
+          "sha256": "b58de94214043cae595b4149d5fa2429128bb85ceff64e736574366122e67b87"
+        },
+        "database_description/OBJ_CLASSES.csv": {
+          "size": 230,
+          "sha256": "c9816896336c1633e4087d53a3d2d09f090bfde2a5f78bf6b6313692d9809543"
+        },
+        "database_description/PRED_CLASSES.csv": {
+          "size": 238,
+          "sha256": "6909b1601a5ed0f91614452f59475fc399afb3ffd8a163c0f2b85f3d4b4eb51b"
+        },
+        "image_and_language.sqlite": {
+          "size": 138891264,
+          "sha256": "e2fde5486e977b4fde2097bbfbb789be5950753872a3707956b946c92080d0f1"
+        },
+        "schema.sql": {
+          "size": 1769,
+          "sha256": "f19d4c2205496cfe341ce89f35cb3fd8777189180d89670d07b7b9f56f513a6a"
+        }
+      }
+    },
+    "language_corpus": {
+      "sqlite": "databases/language_corpus/language_corpus.sqlite",
+      "sqlite_sha256": "826e913eb22387a8b4a59da8ba6e7e539ea0d288565b2da5b0ec708baffb7d15",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/biwords.csv": {
+          "size": 477,
+          "sha256": "e04b20e9e6a6e2ed878cb85dd0cd3e0f7a51389afd3e1d9e9c1e41676eb60653"
+        },
+        "database_description/langs.csv": {
+          "size": 421,
+          "sha256": "108acd6e704f56a394e6715ea377205a1ed0ab2124c84e6522727ab887ccee92"
+        },
+        "database_description/langs_words.csv": {
+          "size": 330,
+          "sha256": "6e665eb02194c8aa8fe33bd2e1c72050aa6cf144fed232e92e6e36ac45e493b3"
+        },
+        "database_description/pages.csv": {
+          "size": 440,
+          "sha256": "ff26502a69224c2d6cb0d9330fa52acb42155be5fadc52ca2d94e83e4e8c2d5f"
+        },
+        "database_description/pages_words.csv": {
+          "size": 288,
+          "sha256": "111e907b1d0740af9b7c9c7341bd3874bfbf27743e5bd5d801fdc4a68fae6adf"
+        },
+        "database_description/words.csv": {
+          "size": 246,
+          "sha256": "f7298beaaf7ed26df874c63fa6fdc781191c0a0c091c749426c6f8b9f7820c93"
+        },
+        "language_corpus.sqlite": {
+          "size": 2383298560,
+          "sha256": "826e913eb22387a8b4a59da8ba6e7e539ea0d288565b2da5b0ec708baffb7d15"
+        },
+        "schema.sql": {
+          "size": 3333,
+          "sha256": "4f97b78d3b93f91fe7da4bf4b2db0fc7c0ad58c66e0c2d042844fb25f7b3cef9"
+        }
+      }
+    },
+    "law_episode": {
+      "sqlite": "databases/law_episode/law_episode.sqlite",
+      "sqlite_sha256": "164ae73150ba2f081931fcca583aafc51f319c239eab3e0005ac1a08e6f95fc7",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/Award.csv": {
+          "size": 759,
+          "sha256": "82d7a697817c5428c1493734821b9ab74b3193a0f97263952e7248cb307c937a"
+        },
+        "database_description/Credit.csv": {
+          "size": 808,
+          "sha256": "dae38586a12d1f13af9686370890b3c3bc2a6096ac3d577cf2ec3a2e54bbfd8f"
+        },
+        "database_description/Episode.csv": {
+          "size": 925,
+          "sha256": "bf24f4c9913e97202c7df9e36ea7ebb3303b5a62921f8f1b7cc23d08c900155e"
+        },
+        "database_description/Keyword.csv": {
+          "size": 192,
+          "sha256": "dcafd22525409275c8a6c54996753016646fdad908399618e4dc68ab66b6a20b"
+        },
+        "database_description/Person.csv": {
+          "size": 1066,
+          "sha256": "b3dd598037560f98c684bf4a162c180618f94d9671d762f13d8e0b9a1adaff55"
+        },
+        "database_description/Vote.csv": {
+          "size": 560,
+          "sha256": "8e2701e229b4cfa7730eda9286df1e2348d25e7f4653fb6aa1c8a48f3886e199"
+        },
+        "law_episode.sqlite": {
+          "size": 548864,
+          "sha256": "164ae73150ba2f081931fcca583aafc51f319c239eab3e0005ac1a08e6f95fc7"
+        },
+        "schema.sql": {
+          "size": 1673,
+          "sha256": "33e717b155381d15890a20dde4f0e84e1d4ce64cace9a0e23bf22b718c904550"
+        }
+      }
+    },
+    "legislator": {
+      "sqlite": "databases/legislator/legislator.sqlite",
+      "sqlite_sha256": "7fb0b945de2e21967c6f857325a42c727ef486e9f283520e2337c2ff08efdf4c",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/current-terms.csv": {
+          "size": 4849,
+          "sha256": "3dbddcdd983fab0cfce8ee7e2d93481e2df9b6f3b7d49c5b106896613bffcd86"
+        },
+        "database_description/current.csv": {
+          "size": 3661,
+          "sha256": "efb9f222d03652f86769306fa94cac852ce0f344b0cd0785010bd46f15b609c5"
+        },
+        "database_description/historical-terms.csv": {
+          "size": 4887,
+          "sha256": "2aa54ae117b1b5998298a48c012026ab1a950ab4f95fdae5d1a15e633b5009c2"
+        },
+        "database_description/historical.csv": {
+          "size": 3888,
+          "sha256": "f96f55a0c9c3fb460993f44e25d5112989f9ea12988712a4afea04e3292b3c66"
+        },
+        "database_description/social-media.csv": {
+          "size": 980,
+          "sha256": "1104467d998f4d586462681a89767bf6259da2f4dbb3d4b32af9d426e5c0a8b7"
+        },
+        "legislator.sqlite": {
+          "size": 3485696,
+          "sha256": "7fb0b945de2e21967c6f857325a42c727ef486e9f283520e2337c2ff08efdf4c"
+        },
+        "schema.sql": {
+          "size": 3768,
+          "sha256": "11b8a6a1d4a618578bdb8a5a64543f999d6a0b84fd9f48ea51d9e085c9eb965c"
+        }
+      }
+    },
+    "mental_health_survey": {
+      "sqlite": "databases/mental_health_survey/mental_health_survey.sqlite",
+      "sqlite_sha256": "677194717340a10ed4ec490297d695b6bb7614e928bedc81d4753bb13d47433c",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/Answer.csv": {
+          "size": 718,
+          "sha256": "dcbe71db0be37ae5a870b5ea9e242eb6a911c12baa39a35cb74a31361c9ea190"
+        },
+        "database_description/Question.csv": {
+          "size": 266,
+          "sha256": "05524a1f0a706698e8976dbb8e732fe86b8b367a9857c3ca30ebbd08ce40e600"
+        },
+        "database_description/Survey.csv": {
+          "size": 316,
+          "sha256": "0a15835a950ab9bc4d4fff20225427105e2b9af76b211aa28091e8f1c52bcb34"
+        },
+        "mental_health_survey.sqlite": {
+          "size": 18276352,
+          "sha256": "677194717340a10ed4ec490297d695b6bb7614e928bedc81d4753bb13d47433c"
+        },
+        "schema.sql": {
+          "size": 596,
+          "sha256": "7e929b8d28561675bfb97dda82cc20ba7eabef460840a61a68835108aef725ed"
+        }
+      }
+    },
+    "menu": {
+      "sqlite": "databases/menu/menu.sqlite",
+      "sqlite_sha256": "d38ef4f6982d34a536bb169e4af9b31f6b97d3959048f4fc1bdd5f9e15462d08",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/Dish.csv": {
+          "size": 1220,
+          "sha256": "e8a1694cf43bc088acf0bf24b3271ba5ad926171ea0afaa2a70a16e3d0d804b7"
+        },
+        "database_description/Menu.csv": {
+          "size": 1358,
+          "sha256": "25a3b7f7ed02302624924df2e39645e2e8c9e23fc44240be33cdeb45f7379994"
+        },
+        "database_description/MenuItem.csv": {
+          "size": 599,
+          "sha256": "b31207822dcdce016e1ec129a431a74d692898ff077dc7a4c19bdc7804f72aa5"
+        },
+        "database_description/MenuPage.csv": {
+          "size": 423,
+          "sha256": "86b17d5dd1d6f20c10c99b34dca356fcd5b5a80e49165321e6c69fce40be66e9"
+        },
+        "menu.sqlite": {
+          "size": 272371712,
+          "sha256": "d38ef4f6982d34a536bb169e4af9b31f6b97d3959048f4fc1bdd5f9e15462d08"
+        },
+        "schema.sql": {
+          "size": 1596,
+          "sha256": "272a78eda320a032f3e2b3b807b890ea74e6039cc1b2fa9f105f585c65333c4b"
+        }
+      }
+    },
+    "mondial_geo": {
+      "sqlite": "databases/mondial_geo/mondial_geo.sqlite",
+      "sqlite_sha256": "02e71c23c27973be373e0c110600b4f12c77904c7594f3e345310511fe8b8d63",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/borders.csv": {
+          "size": 214,
+          "sha256": "33a57f78a4be654fd1e65cd979dfd9f33ecb524ce692d738b75d43d0bf9be1eb"
+        },
+        "database_description/city.csv": {
+          "size": 353,
+          "sha256": "eb938e9d968a81c51de2a81f9e6ebf77e7a8811c4a8b2acf299b260485d00957"
+        },
+        "database_description/continent.csv": {
+          "size": 161,
+          "sha256": "e44abb78dcbd51987a1aadf05bd1079b218703c4ac313c0f17ddf2b5e4cf3d21"
+        },
+        "database_description/country.csv": {
+          "size": 321,
+          "sha256": "139acb50c698e3f5b6c874bd50c8227175a6a62d6fe0846afced873f96c2c345"
+        },
+        "database_description/desert.csv": {
+          "size": 276,
+          "sha256": "32e1d4c3a080f5af8fd3a9a1cd75ba9c7fff0161b4b2f55afd1f3557f85888a8"
+        },
+        "database_description/economy.csv": {
+          "size": 383,
+          "sha256": "a14f9c03acaf99dc6fc2d84af38a6b733a8a0eed66b9b2596166b5df5e759a5b"
+        },
+        "database_description/encompasses.csv": {
+          "size": 232,
+          "sha256": "b53b97b9a6911181ccaa8d2dfd33c148d0c260bc975cceca5840a6e65fbbf612"
+        },
+        "database_description/ethnicGroup.csv": {
+          "size": 215,
+          "sha256": "36852904d58c39cf9a20320d32d322803b2baa3bac9c2134091cd4d705793987"
+        },
+        "database_description/geo_desert.csv": {
+          "size": 221,
+          "sha256": "e827d07f14f06a090cb75b9a9176da300916ca008d18ad4d79c3ff1c5a0f0ca4"
+        },
+        "database_description/geo_estuary.csv": {
+          "size": 219,
+          "sha256": "7860b8f133acb0a9800d669b080b1418e7f66c17a67f08b6b0614840efadde50"
+        },
+        "database_description/geo_island.csv": {
+          "size": 221,
+          "sha256": "723fb75eb69099ba693bca36fa5a46772ea9fb457cd30ff1247b49dd7df3488f"
+        },
+        "database_description/geo_lake.csv": {
+          "size": 217,
+          "sha256": "c9b5b37f6cbd8d69466f7fe08e9f4be21191dbeeb80b551b920887b80b3d8680"
+        },
+        "database_description/geo_mountain.csv": {
+          "size": 225,
+          "sha256": "bcdd35b4beaf5bd02b977376f7770ed334402339909ccea4dc45ac519dc5710f"
+        },
+        "database_description/geo_river.csv": {
+          "size": 219,
+          "sha256": "7860b8f133acb0a9800d669b080b1418e7f66c17a67f08b6b0614840efadde50"
+        },
+        "database_description/geo_sea.csv": {
+          "size": 215,
+          "sha256": "bb434b512d19cc149c46a2508157c757c7a79c68ee575160357c55741796fad7"
+        },
+        "database_description/geo_source.csv": {
+          "size": 219,
+          "sha256": "7860b8f133acb0a9800d669b080b1418e7f66c17a67f08b6b0614840efadde50"
+        },
+        "database_description/isMember.csv": {
+          "size": 137,
+          "sha256": "4f6358f634b3dfa44f65fccf9ed28442145178d71e5778d15b5c32f6deb04e76"
+        },
+        "database_description/island.csv": {
+          "size": 355,
+          "sha256": "47725559a461a691d173f59c34bb73a93eb89f5215751066f2045e398eb3e3a4"
+        },
+        "database_description/islandIn.csv": {
+          "size": 142,
+          "sha256": "4f921fe386e0cc7eacb124219d36519a2be60e8c6917abb4872a99700241eb0f"
+        },
+        "database_description/lake.csv": {
+          "size": 412,
+          "sha256": "b86a0fa6187eea2ad3cb260f0469f944fd2aa16e3a5c08b224c311449b9d4173"
+        },
+        "database_description/language.csv": {
+          "size": 214,
+          "sha256": "451d56f76ab76ba31077cdb178147ff5559287d214c00a1fdcb9ea5c827785d8"
+        },
+        "database_description/located.csv": {
+          "size": 461,
+          "sha256": "29d50b32c2adc56e38a081a8efdeae9dab0543de8bd32ff5cbe430585575fcc4"
+        },
+        "database_description/locatedOn.csv": {
+          "size": 301,
+          "sha256": "f9256ce5a9f252067e169a90bef89d1ff33e9ba56b81ee2a6c50a54787228a6a"
+        },
+        "database_description/mergeswith.csv": {
+          "size": 172,
+          "sha256": "adda9db0231004857f29a17a99471409bf619668925dcde4dc073bf35e593368"
+        },
+        "database_description/mountain.csv": {
+          "size": 441,
+          "sha256": "937a395b6cb81a31ba45e2cd769ad6521b8179928f37583f4cf04aa8a3deb62d"
+        },
+        "database_description/mountainonisland.csv": {
+          "size": 164,
+          "sha256": "4085f21920cac5bec401305e64459a74d5465c4818a897e97a6acfa7b6d720d2"
+        },
+        "database_description/organization.csv": {
+          "size": 425,
+          "sha256": "ad385d5f7c2c886b8e00356f03f28be161d76276e70acc57f0a0919fc086c60c"
+        },
+        "database_description/politics.csv": {
+          "size": 357,
+          "sha256": "adc7c24bc514fa27eee047768ed946b4616711829f50bbabc07247287972c1bc"
+        },
+        "database_description/population.csv": {
+          "size": 263,
+          "sha256": "c9ef0995815bd04e833f77a64b3f1b76b43771d93c613bade417b31882ccb4af"
+        },
+        "database_description/province.csv": {
+          "size": 525,
+          "sha256": "5aa46c8676d1360fd2d8f5ac4ef1e2f354d0b2c0c53c7c61b2b66f7080482a6b"
+        },
+        "database_description/religion.csv": {
+          "size": 214,
+          "sha256": "16b6e9d888e03fc048de411c1b72e0168e8131775041a5042ce3ac5976273854"
+        },
+        "database_description/river.csv": {
+          "size": 707,
+          "sha256": "ffe877b28333921504f4772148413312c4174d127c5c70ac5837c47fa6054d32"
+        },
+        "database_description/sea.csv": {
+          "size": 160,
+          "sha256": "5611371c72f55d2f8065f9df58af41c3641612ccb17f4cb7b18591ee8f6916ab"
+        },
+        "database_description/target.csv": {
+          "size": 117,
+          "sha256": "fda2de01958994d705e542657f5aa00b636effdb91917ae79b2293675c64f5d3"
+        },
+        "mondial_geo.sqlite": {
+          "size": 2113536,
+          "sha256": "02e71c23c27973be373e0c110600b4f12c77904c7594f3e345310511fe8b8d63"
+        },
+        "schema.sql": {
+          "size": 13693,
+          "sha256": "82f9e60caa056452747e9fe981f4bacbebcaa88409e02231e5bcc819f4869ed8"
+        }
+      }
+    },
+    "movie": {
+      "sqlite": "databases/movie/movie.sqlite",
+      "sqlite_sha256": "4d87ad371470f07af926e4bbca2784aed9a643935dd6e6a00d8009aad1816547",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/actor.csv": {
+          "size": 594,
+          "sha256": "43c748c585e7a16801233ead87cec4cc759d700f7e44fcd6f9b7f5ab5f4337a9"
+        },
+        "database_description/characters.csv": {
+          "size": 522,
+          "sha256": "5b125668ccf62452c1c6fff39742c82e9fd4ddd99f5da79131fdaeae22e9699f"
+        },
+        "database_description/movie.csv": {
+          "size": 1155,
+          "sha256": "7118153c8b3e8db79f134ea0aa91ba015f719f3ad7a84e87a9e96dbe7ae79d6a"
+        },
+        "movie.sqlite": {
+          "size": 1568768,
+          "sha256": "4d87ad371470f07af926e4bbca2784aed9a643935dd6e6a00d8009aad1816547"
+        },
+        "schema.sql": {
+          "size": 1067,
+          "sha256": "be0e2619174af111affa5cd04b63a1ae319a065ae338f0fe3bfe4d883bc484fd"
+        }
+      }
+    },
+    "movie_3": {
+      "sqlite": "databases/movie_3/movie_3.sqlite",
+      "sqlite_sha256": "af79f59f94e64e43fb0bb6a8fdc6e6d3a2017aec9dfcb5519bc840d16e01871f",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/actor.csv": {
+          "size": 317,
+          "sha256": "891b0d69740f831436b95c9ec5acb1c64cd77ead92ed89191cb0cfdcf433cf6a"
+        },
+        "database_description/address.csv": {
+          "size": 642,
+          "sha256": "63ed818d12b4dedf10216b8876ae966b85e8dbcf160157e71ebb66f260577c5b"
+        },
+        "database_description/category.csv": {
+          "size": 257,
+          "sha256": "be3c639cedac60ed9e4f21893ec1200b0538c45dc2e9622f3dd019f007c5b554"
+        },
+        "database_description/city.csv": {
+          "size": 331,
+          "sha256": "ab917606605f966df15a1128d0058281e62b2ec52dad7f04e5bc94ec7084fb24"
+        },
+        "database_description/country.csv": {
+          "size": 1112,
+          "sha256": "cdea4b83ecf1f1fe780b32ea061d88d61dd49e4d3f00f3372323a980ab191344"
+        },
+        "database_description/customer.csv": {
+          "size": 661,
+          "sha256": "9f25f09d1b255736f2105eae5c30e7d1fa699ad0abc24b793f24b14a559fe39b"
+        },
+        "database_description/film.csv": {
+          "size": 1167,
+          "sha256": "126fae5df0f6e4e735e25ac7627c926d5f42cf4da384bc48e64748d4e0f38247"
+        },
+        "database_description/film_actor.csv": {
+          "size": 272,
+          "sha256": "6e3adfa3d20d85b6b242588c9132a4d8bb2cca43c882f0c5011274a00cc84592"
+        },
+        "database_description/film_category.csv": {
+          "size": 279,
+          "sha256": "a01610f9a1d87c52613980cabeaf5b4c043041543be78d3ea247d58aa1560a5e"
+        },
+        "database_description/film_text.csv": {
+          "size": 236,
+          "sha256": "8799939c5dd26744aebbbd8154ab61ff41dd6f614418f73095b41ee887045da0"
+        },
+        "database_description/inventory.csv": {
+          "size": 339,
+          "sha256": "d680045819c3e6640dbcdec3020cf8fc4e92be701ee089328cb497e61ca6c88b"
+        },
+        "database_description/language.csv": {
+          "size": 261,
+          "sha256": "4d368645010fec65eaefbdd5e72a42842149e78cd34378ad0224c4a351babe6b"
+        },
+        "database_description/payment.csv": {
+          "size": 565,
+          "sha256": "5f4609bbaa111526c33ad2e3e16ac0c8536a62446c1e469d1d6743527da1c2f3"
+        },
+        "database_description/rental.csv": {
+          "size": 548,
+          "sha256": "7b7f8629d27c85e97f0760d3f6355f94144fda6519154e8b33554b8a3065f509"
+        },
+        "database_description/staff.csv": {
+          "size": 720,
+          "sha256": "8305bf4888e42860b715fa50a933e7ccce36c69b31a34a020b91221633157c12"
+        },
+        "database_description/store.csv": {
+          "size": 366,
+          "sha256": "2ee9c29ca66b10db28e4c24513bd51f5d3d921dd3f7e117892f86f31e2a38c25"
+        },
+        "movie_3.sqlite": {
+          "size": 6356992,
+          "sha256": "af79f59f94e64e43fb0bb6a8fdc6e6d3a2017aec9dfcb5519bc840d16e01871f"
+        },
+        "schema.sql": {
+          "size": 6941,
+          "sha256": "d7647ce5e76aa674237a4ce66d7b86bab057a5d0a1ef889183fb0f44c93e57c0"
+        }
+      }
+    },
+    "movie_platform": {
+      "sqlite": "databases/movie_platform/movie_platform.sqlite",
+      "sqlite_sha256": "cd03bfa8c12445c40f46dcd69811d02fa3df917fbe54f4d886ac0f149c4004a9",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/lists.csv": {
+          "size": 748,
+          "sha256": "292f4bca3965939b425413e5a41e97d21f3ac5186040ecd92eeddb327b8c6961"
+        },
+        "database_description/lists_users.csv": {
+          "size": 1305,
+          "sha256": "14f392b1a527f0806c446cb7ff8790b620680eb92e1eb97679e76fc81ef07061"
+        },
+        "database_description/movies.csv": {
+          "size": 680,
+          "sha256": "3c5958dca5ebabde1f096d88b05d7423e05f3acf621dcfc774097ccbc5ef0037"
+        },
+        "database_description/ratings.csv": {
+          "size": 1187,
+          "sha256": "2fba5c5f893f69d803fbbd34286a7a25abdc2ed94505f6078d46d610ac5bb4a2"
+        },
+        "database_description/ratings_users.csv": {
+          "size": 1183,
+          "sha256": "2707ca4aaf0116d1ed1f926c6a90f69db0e9e0ba09ef6932df473e9e3d0ffb94"
+        },
+        "movie_platform.sqlite": {
+          "size": 4311130112,
+          "sha256": "cd03bfa8c12445c40f46dcd69811d02fa3df917fbe54f4d886ac0f149c4004a9"
+        },
+        "schema.sql": {
+          "size": 2652,
+          "sha256": "3def91c6c11397ba50e80b9946798d67e0af0717079f61d0a0242ca211a8f27e"
+        }
+      }
+    },
+    "movielens": {
+      "sqlite": "databases/movielens/movielens.sqlite",
+      "sqlite_sha256": "7c0f4f556f28e787eef6ed52ad2745f05124302c9405a977643ceb5f190ee431",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/actors.csv": {
+          "size": 298,
+          "sha256": "9e9b44fe224a39c5c3190bb62eaf82115e95ac1e75560fa5924b4287c092d309"
+        },
+        "database_description/directors.csv": {
+          "size": 368,
+          "sha256": "fe4877f25885ce445be26cf48923dfb3f1b4618e3fbae40a1d226f816675a194"
+        },
+        "database_description/movies.csv": {
+          "size": 322,
+          "sha256": "b8f793d259746c20a3428c9566455992a143cb6249e2149d300dd546b92e2595"
+        },
+        "database_description/movies2actors.csv": {
+          "size": 249,
+          "sha256": "146e2d63f9d4694c3ced302edfbc3dc4650bfe2391396e3a485c7d3c0c49faec"
+        },
+        "database_description/movies2directors.csv": {
+          "size": 238,
+          "sha256": "fa491e951be0304ffd36b74a65fc637fea5965230b8b5ea478c51340a1a2c488"
+        },
+        "database_description/u2base.csv": {
+          "size": 324,
+          "sha256": "825d0f79f6568611714ec0f312966398a2d0153b0a71fab3187606676c253460"
+        },
+        "database_description/users.csv": {
+          "size": 406,
+          "sha256": "15b0ddd93bdb55a6f0bd314cfcc961188a2f7261c66fa346bc7eb7a1bba145d7"
+        },
+        "movielens.sqlite": {
+          "size": 85786624,
+          "sha256": "7c0f4f556f28e787eef6ed52ad2745f05124302c9405a977643ceb5f190ee431"
+        },
+        "schema.sql": {
+          "size": 1816,
+          "sha256": "f27aacba4245c160690d55d4d33fd4172b6d5874440d0c770c211246541e56f5"
+        }
+      }
+    },
+    "movies_4": {
+      "sqlite": "databases/movies_4/movies_4.sqlite",
+      "sqlite_sha256": "65bdaa5265e5d84fc97cc22eb977bff86755c7d07f2f607d7bb3d9e36046afcd",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/country.csv": {
+          "size": 489,
+          "sha256": "32ee51feb1f5f2587816bfc0ea59d06e24c2be40a190ae41fa473bb1307fbbb6"
+        },
+        "database_description/department.csv": {
+          "size": 220,
+          "sha256": "0aabc96151a92c97b7905d20d2540b8f101d4068dae9b225b6cc285ae28de83a"
+        },
+        "database_description/gender.csv": {
+          "size": 222,
+          "sha256": "90631f40d0c3d0f1e0b838ac691603f3716c19fc2f6c00f8df4d4509a5c80d81"
+        },
+        "database_description/genre.csv": {
+          "size": 172,
+          "sha256": "98f584e8df6756df863aaca3104dc30619b0a291642c3bf66b4b32a1a89bbab2"
+        },
+        "database_description/keyword.csv": {
+          "size": 194,
+          "sha256": "9e3c3903966f78f897561224f49ce71249f1ed338e3ceb0316e092081232d26b"
+        },
+        "database_description/language.csv": {
+          "size": 340,
+          "sha256": "102409062a1b98f7581bb2e0ac15ee0d5306182a6101a1fbeaf47609bcd2bf80"
+        },
+        "database_description/language_role.csv": {
+          "size": 467,
+          "sha256": "5a46368109b7b4462f33baffd7f16986db455944ac401c3641817ba18710f13e"
+        },
+        "database_description/movie.csv": {
+          "size": 2043,
+          "sha256": "9e4c09aa2afdb3293e3bb7fb9fde23616d68e0e56f178ca24188145cdaec36ea"
+        },
+        "database_description/movie_cast.csv": {
+          "size": 782,
+          "sha256": "d44c65319046dd7e3f4370df4337e8b405263f06dcf216a83f2040b67b59e4d2"
+        },
+        "database_description/movie_company.csv": {
+          "size": 411,
+          "sha256": "38032607d1615923fd9339f3de757c09ab4a2fa26439674825fee695db164406"
+        },
+        "database_description/movie_crew.csv": {
+          "size": 475,
+          "sha256": "68432e4a2dddeaaf30bac462be1453b7664c8b38a606dcfc970fe999a5d4fad4"
+        },
+        "database_description/movie_genres.csv": {
+          "size": 235,
+          "sha256": "6ec59052c4d8d8ee14e65caed98c273166f9d03f4ca7aa7440b8b3c872f56230"
+        },
+        "database_description/movie_keywords.csv": {
+          "size": 376,
+          "sha256": "6b92caa47a7b63f7d152d59c6b011d29ee3492210b344318f1790038c806fd3c"
+        },
+        "database_description/movie_languages.csv": {
+          "size": 325,
+          "sha256": "a3d8c3412227d8461870895cc3120a76114db8616f752555e615af1ca5381309"
+        },
+        "database_description/person.csv": {
+          "size": 200,
+          "sha256": "39f95f4d34e49c49cc36042324b7e6b3378d5e950584b2ca6a81be6f24eec428"
+        },
+        "database_description/production_company.csv": {
+          "size": 206,
+          "sha256": "bebee0d7d223f3cb6d6375a422f46cd003164ec8f425888fedc0a322d5e693cc"
+        },
+        "database_description/production_country.csv": {
+          "size": 197,
+          "sha256": "e5ce85a2d1e5c7970d25c7fa511d065f15e20b923ffcbe8ee665752b09d54ccd"
+        },
+        "movies_4.sqlite": {
+          "size": 13070336,
+          "sha256": "65bdaa5265e5d84fc97cc22eb977bff86755c7d07f2f607d7bb3d9e36046afcd"
+        },
+        "schema.sql": {
+          "size": 3707,
+          "sha256": "d36021d679a8c3d1f5f51456cfb8ae991262d227a107ffcaf65dafdc0cecb7cd"
+        }
+      }
+    },
+    "music_platform_2": {
+      "sqlite": "databases/music_platform_2/music_platform_2.sqlite",
+      "sqlite_sha256": "5267beadeb3928665704da6b5f265400b4821988404666ce337b35203a8f9a09",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/categories.csv": {
+          "size": 254,
+          "sha256": "1735662f860e92cef522f6cebf0a50410b24cc216767cf9e11cc7e906441ba0b"
+        },
+        "database_description/podcasts.csv": {
+          "size": 587,
+          "sha256": "fe45b35eb655230a1dec8833958f2e4d6b4c16cbe881061d9a02c31257ed4ab5"
+        },
+        "database_description/reviews.csv": {
+          "size": 772,
+          "sha256": "9fc0b1e63a55b2eae59cbde9ac80c612b800788e3cf002d5cc2cb31c15da23e7"
+        },
+        "database_description/runs.csv": {
+          "size": 291,
+          "sha256": "8560cd8de164f362165b3efdbbf5a5474bf361cda412c3755e9051d12b928799"
+        },
+        "music_platform_2.sqlite": {
+          "size": 1554345984,
+          "sha256": "5267beadeb3928665704da6b5f265400b4821988404666ce337b35203a8f9a09"
+        },
+        "schema.sql": {
+          "size": 946,
+          "sha256": "01870d1150e608de3835444d9c6b7b22da9ca5823f4fb57838b3b5a05ff31da6"
+        }
+      }
+    },
+    "music_tracker": {
+      "sqlite": "databases/music_tracker/music_tracker.sqlite",
+      "sqlite_sha256": "7c2444428e987218e2ce0655e489448dac95cec1225ba965183f09961034038f",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/tags.csv": {
+          "size": 208,
+          "sha256": "32faf55e83eae148962ca7fe4db2fbc67ef6babfb5f5451866cc5cd85c64d240"
+        },
+        "database_description/torrents.csv": {
+          "size": 472,
+          "sha256": "02244d76e64ca1a1e85e11ddcf595c4d32bf1c7630ab99d9978824e4947576db"
+        },
+        "music_tracker.sqlite": {
+          "size": 15204352,
+          "sha256": "7c2444428e987218e2ce0655e489448dac95cec1225ba965183f09961034038f"
+        },
+        "schema.sql": {
+          "size": 519,
+          "sha256": "e155cde1f9f99006e149153e838b28049e1b334d6e2bc485ee38477f4fc551b9"
+        }
+      }
+    },
+    "olympics": {
+      "sqlite": "databases/olympics/olympics.sqlite",
+      "sqlite_sha256": "c34a94838914a78f62c2989b729907aa9f58cd45b93567ab211a8a840957e074",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/city.csv": {
+          "size": 176,
+          "sha256": "2a886d9b1d18ff29180e485ca1c84c0d6e2798073c0a1bd4fa998b54fde1ad4c"
+        },
+        "database_description/competitor_event.csv": {
+          "size": 645,
+          "sha256": "fc9bf26a1ef650d62a6c3a0bee830f4a90d5bfcfb24785cc8e5e39396ca31a3d"
+        },
+        "database_description/event.csv": {
+          "size": 333,
+          "sha256": "4d3da908961c6d44c428b91eafca4751426851e1535e25427085a0bcf8a8022f"
+        },
+        "database_description/games.csv": {
+          "size": 640,
+          "sha256": "3aaed16efcb1f796c4cca821320ff4b09d4f1ec06bb6327171f5cd7f63cda9de"
+        },
+        "database_description/games_city.csv": {
+          "size": 230,
+          "sha256": "427238c4bec9c7ddb9cc897ccffb71b0377ba03e04a5a2ece8fb455bfe318084"
+        },
+        "database_description/games_competitor.csv": {
+          "size": 650,
+          "sha256": "fa3a0c49c9440e767de2602e003e1c502610314dcd3f6ff42d4cc89a3ab9bad3"
+        },
+        "database_description/medal.csv": {
+          "size": 182,
+          "sha256": "c14d3472395e3c884917ab47db64f59a191284f6329641fcfd2a186155b40d6c"
+        },
+        "database_description/noc_region.csv": {
+          "size": 408,
+          "sha256": "42c64b19c954c8179595b820dacb516c8d0f2ea6b7360a0d66de9550d180798d"
+        },
+        "database_description/person.csv": {
+          "size": 726,
+          "sha256": "f97922383444c461bd0225fec53db4794d52e79c53346c83b46282bc24b95ba1"
+        },
+        "database_description/person_region.csv": {
+          "size": 214,
+          "sha256": "fa29844e98d792f76f40b8a18a6afb64f9faa6596277b68c27aab27f7ee2b271"
+        },
+        "database_description/sport.csv": {
+          "size": 180,
+          "sha256": "1753eac9a343bb4b461586f3854f9b6d454a0aea82c87d70b26cdfb3603d293d"
+        },
+        "olympics.sqlite": {
+          "size": 18145280,
+          "sha256": "c34a94838914a78f62c2989b729907aa9f58cd45b93567ab211a8a840957e074"
+        },
+        "schema.sql": {
+          "size": 2151,
+          "sha256": "bd21ae4927930e04d917caf183345c4a6b5980ba918b25bf05c7f6616ad3d45d"
+        }
+      }
+    },
+    "professional_basketball": {
+      "sqlite": "databases/professional_basketball/professional_basketball.sqlite",
+      "sqlite_sha256": "11bc18807f9209e4fae852695907c77961a208639e25b59def05802c9f0b8839",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/awards_coaches.csv": {
+          "size": 511,
+          "sha256": "7112a0c80f3cf108e7af481b7f7e2e280800a0b7066c4cf0bc4b23d06f7e4f93"
+        },
+        "database_description/awards_players.csv": {
+          "size": 522,
+          "sha256": "a0b21a7269d1b57e7d42d5ff8eeb5804fa3e8ab05a1fb88d2c4b4a79f045028e"
+        },
+        "database_description/coaches.csv": {
+          "size": 1022,
+          "sha256": "535ec479bca32cb67bb672bf4711bebbedfedc1f0b2ef5969e7fc456b2467ca2"
+        },
+        "database_description/draft.csv": {
+          "size": 1290,
+          "sha256": "f9d0ff3033004267a2cd751d7b1904e5680ed17ff10ee0f73a3b05d3fd5fa9b1"
+        },
+        "database_description/player_allstar.csv": {
+          "size": 2228,
+          "sha256": "43fc524e09eb1c6ab9f23925044f90e94b3582a5874353089677d6dd7d587c3a"
+        },
+        "database_description/players.csv": {
+          "size": 1793,
+          "sha256": "d66de178426671adcbb0fb7225ee61dce0047e48c6d59ea17486686efecd5066"
+        },
+        "database_description/players_teams.csv": {
+          "size": 4409,
+          "sha256": "08ea24735de1fde0b46e317a94271bc31f42aedf61535b7d307bb686945f34f7"
+        },
+        "database_description/series_post.csv": {
+          "size": 558,
+          "sha256": "68244bf0a54014a9ccc6fba5aad8015ef4ed05399a2ad1f032f1330baca11a69"
+        },
+        "database_description/teams.csv": {
+          "size": 1363,
+          "sha256": "bc43eee0cb352ba707ec2aeeceb731e67380f52a3e18261a9eba87a1c0c5f238"
+        },
+        "professional_basketball.sqlite": {
+          "size": 6668288,
+          "sha256": "11bc18807f9209e4fae852695907c77961a208639e25b59def05802c9f0b8839"
+        },
+        "schema.sql": {
+          "size": 8150,
+          "sha256": "33a7f6c559d4694e17a182970bc5143e8f3d7545fc0e58aea14da84b3a69f9dc"
+        }
+      }
+    },
+    "public_review_platform": {
+      "sqlite": "databases/public_review_platform/public_review_platform.sqlite",
+      "sqlite_sha256": "d87fa4bbcb2d5daec149330d5c47378b2c669222e616bfe2c04cc3624e7ad4ba",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/Attributes.csv": {
+          "size": 220,
+          "sha256": "47bf09e0660cb1e64566672752b8d4cdb4d2cff5561e02071aa416dde5cbd549"
+        },
+        "database_description/Business.csv": {
+          "size": 1103,
+          "sha256": "4597053ae4e9dc91a6b1e89d94f5105f57f91c0f59e82916972d6640b94bfb30"
+        },
+        "database_description/Business_Attributes.csv": {
+          "size": 398,
+          "sha256": "297efcbb30a84702b11db3b7f5571bddd7642367140ba554ce08b777222597d0"
+        },
+        "database_description/Business_Categories.csv": {
+          "size": 221,
+          "sha256": "0341f5608f2094785feab61a0af17aa4e14a1969080d0584a6c8aa1b28685abe"
+        },
+        "database_description/Business_Hours.csv": {
+          "size": 432,
+          "sha256": "b82ba9d317d2c0c9a6fbc4b94f3ebf037c018fb2590c9bde7ed31fd011614de6"
+        },
+        "database_description/Categories.csv": {
+          "size": 152,
+          "sha256": "09f95f44237ec3476fc921cf181c856aa3287307e89e955210614e26426d7c74"
+        },
+        "database_description/Checkins.csv": {
+          "size": 895,
+          "sha256": "4a8796a2cdf20547e035b9420f80c72280945e24444d4fa0bc72f80eaac5b857"
+        },
+        "database_description/Compliments.csv": {
+          "size": 160,
+          "sha256": "1ed049cc7a88235550749e3832dd408ecc34fc1f7f1bca25e71f486cc68758f9"
+        },
+        "database_description/Days.csv": {
+          "size": 211,
+          "sha256": "6dcc378af577fbdf4889ba0efb0ecc00ef48ed7c1c5805b8f6e368a47827660a"
+        },
+        "database_description/Elite.csv": {
+          "size": 196,
+          "sha256": "3b366573eebf865fd763cfd24cbf0062a85184f129b2555109afd5bdc53e156a"
+        },
+        "database_description/Reviews.csv": {
+          "size": 985,
+          "sha256": "1396e852f89028eb1772cfa126edc3980f0ac9ee41d7b597eee3799d029595d8"
+        },
+        "database_description/Tips.csv": {
+          "size": 399,
+          "sha256": "db0f85f1f65f1a6ea8162a8d502ab51e342f186dbb4d51edd24715c8fce3f424"
+        },
+        "database_description/Users.csv": {
+          "size": 873,
+          "sha256": "aff3a9a23341fcd56d09cebdd7ae1dde64f3adece171c1c1d5b2093f7d2a7320"
+        },
+        "database_description/Users_Compliments.csv": {
+          "size": 445,
+          "sha256": "2d1c0cde0b5dbb5d0b7bdd08981bfa26d31f62df1435f8a5b177893ec90c54df"
+        },
+        "database_description/Years.csv": {
+          "size": 192,
+          "sha256": "488a10f00365b503d4f8874fff48ab24a04511f3a147c018a1a83bdff9f1b207"
+        },
+        "public_review_platform.sqlite": {
+          "size": 65339392,
+          "sha256": "d87fa4bbcb2d5daec149330d5c47378b2c669222e616bfe2c04cc3624e7ad4ba"
+        },
+        "schema.sql": {
+          "size": 4760,
+          "sha256": "1b0c802e2ccd9b98c1f5fee63a8c1b50de6b884a895301dac231046228fbead6"
+        }
+      }
+    },
+    "regional_sales": {
+      "sqlite": "databases/regional_sales/regional_sales.sqlite",
+      "sqlite_sha256": "9820888505c30dfd913738265ddb9150bf1c33a93e1b236313964ada98423a0c",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/Customers.csv": {
+          "size": 218,
+          "sha256": "5e0f0a38deca8b2160e83d11a6bdc89d849a06aa04ec676cd220b2192102fbc4"
+        },
+        "database_description/Products.csv": {
+          "size": 207,
+          "sha256": "377d2f203665fc51d530b71eb0db86b35d80e7940b0fcbe93b7f3b17f6636249"
+        },
+        "database_description/Regions.csv": {
+          "size": 231,
+          "sha256": "91d0d37504ce1dc6fe6148756476898ca18c6b0a21c63bc6114f4e1df5b4bae1"
+        },
+        "database_description/Sales Orders.csv": {
+          "size": 1272,
+          "sha256": "8cefd71e87dc3682d6498876d68062f29364f3a44c12a34bafdd4f2698b97858"
+        },
+        "database_description/Sales Team.csv": {
+          "size": 227,
+          "sha256": "46ff3b3eb6ef5de1204809ec8fca04a130cd1c6ee9b15dcba0e6e0b14472fa50"
+        },
+        "database_description/Store Locations.csv": {
+          "size": 795,
+          "sha256": "ba615dab14c0e16d19d7543527dd679e6b92163c0b6646332723c03ae533d491"
+        },
+        "regional_sales.sqlite": {
+          "size": 2277376,
+          "sha256": "9820888505c30dfd913738265ddb9150bf1c33a93e1b236313964ada98423a0c"
+        },
+        "schema.sql": {
+          "size": 2223,
+          "sha256": "710ece044f6d0ea4bdad9c59fd9f7aadcdf35f8edc7c93b61c439330db93faf0"
+        }
+      }
+    },
+    "restaurant": {
+      "sqlite": "databases/restaurant/restaurant.sqlite",
+      "sqlite_sha256": "39dbaf39bf244e1062e50d3be9dfd952320bd12e8471a58ae93db6ff83d57504",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/generalinfo.csv": {
+          "size": 562,
+          "sha256": "5cbbf350e0aba5440e688a315e52a9d49db5a583de1ad3d0f05b7f2f276eba01"
+        },
+        "database_description/geographic.csv": {
+          "size": 194,
+          "sha256": "dba36d1ecfbdaa655a6175a1cc426e7e8a777b2d3fc43acecf64f5ca24616d53"
+        },
+        "database_description/location.csv": {
+          "size": 407,
+          "sha256": "3ad97660a90ea5d9294484d330498cce951398719fcd80f4a94e1ede342865e5"
+        },
+        "restaurant.sqlite": {
+          "size": 806912,
+          "sha256": "39dbaf39bf244e1062e50d3be9dfd952320bd12e8471a58ae93db6ff83d57504"
+        },
+        "schema.sql": {
+          "size": 839,
+          "sha256": "394561c5cfd7ce8d46b7ec2499f839cfbb3e05fbc968905731a879de1f19e25d"
+        }
+      }
+    },
+    "retail_complains": {
+      "sqlite": "databases/retail_complains/retail_complains.sqlite",
+      "sqlite_sha256": "03dce545a321d5564f5ac1ccd123bd5948c90ef7b56253fea534e11235cbe8bc",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/callcenterlogs.csv": {
+          "size": 862,
+          "sha256": "daace83a5fe693badea65ff977e3c71bac0205e42a96befeb7bde6ec585d8e1a"
+        },
+        "database_description/client.csv": {
+          "size": 817,
+          "sha256": "66e36b60b5efee1cf12e23b09afe077fd064497af42fd46e9ea99b4823d39175"
+        },
+        "database_description/district.csv": {
+          "size": 240,
+          "sha256": "174de087d61b6c79036a78f8004c77fd88b0eeafb1cfac0ca2fe7d56faf1e37f"
+        },
+        "database_description/events.csv": {
+          "size": 1329,
+          "sha256": "f491ba31a004a318eb19514765c4a3a20c7f7ff728c11586028d1398ce201769"
+        },
+        "database_description/reviews.csv": {
+          "size": 171,
+          "sha256": "a3fed5387064f63a169a9bab3fbe8af0eb90f2093ee0025b56c01cd054b9e4e4"
+        },
+        "database_description/state.csv": {
+          "size": 131,
+          "sha256": "175174f03c7507591b61da86c0ea2f79f5d269adea6a40993f0d7cc1b5341536"
+        },
+        "retail_complains.sqlite": {
+          "size": 25133056,
+          "sha256": "03dce545a321d5564f5ac1ccd123bd5948c90ef7b56253fea534e11235cbe8bc"
+        },
+        "schema.sql": {
+          "size": 2387,
+          "sha256": "a455b964cdd06fb7189129c9c6667b9778789fe1ee9461e09c90cc80b285f0ed"
+        }
+      }
+    },
+    "retail_world": {
+      "sqlite": "databases/retail_world/retail_world.sqlite",
+      "sqlite_sha256": "90ac33a038f95e9f2fae7ed4782b3bbe5e65ee94b7df5422915a745419f77d33",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/Categories.csv": {
+          "size": 302,
+          "sha256": "bc85d345ab28c002ed6edfd6b62f9b093a836ead28f04b900307fbf74b1c7ac1"
+        },
+        "database_description/Customers.csv": {
+          "size": 624,
+          "sha256": "a7559eb81b7418012266ef8de1bce7bf804ec18d9a21daeed8d5f08fcd8e7f8a"
+        },
+        "database_description/Employees.csv": {
+          "size": 1777,
+          "sha256": "bc98dffdf0f8c669073f14f0618f3ff878ee6317dc002742af2f2f820d049895"
+        },
+        "database_description/OrderDetails.csv": {
+          "size": 491,
+          "sha256": "e431eead145981e677da05f36d7dd3cbe156244c5841945e065179aedc49fe06"
+        },
+        "database_description/Orders.csv": {
+          "size": 857,
+          "sha256": "2bafb81d3d3f10882b6848eb071452a90926f31d0a3f20204abc3c0d1c04e4c9"
+        },
+        "database_description/Products.csv": {
+          "size": 472,
+          "sha256": "062af01f6cc603faa19330546ef10b51b667de1b34a1dc22a0f6b7e50adb62eb"
+        },
+        "database_description/Shippers.csv": {
+          "size": 235,
+          "sha256": "88b8011afc28506b9393cad619837f70901c0311cb8c7a1bab1499e6429875d0"
+        },
+        "database_description/Suppliers.csv": {
+          "size": 684,
+          "sha256": "aa2019b643b85467c15063ebfb5244829638c64334ae78583b219e176a3e2117"
+        },
+        "retail_world.sqlite": {
+          "size": 65536,
+          "sha256": "90ac33a038f95e9f2fae7ed4782b3bbe5e65ee94b7df5422915a745419f77d33"
+        },
+        "schema.sql": {
+          "size": 1766,
+          "sha256": "8f8296e6f1096cd602b104fb16887bfad9bb4752adee8d156b44879a5d50de17"
+        }
+      }
+    },
+    "retails": {
+      "sqlite": "databases/retails/retails.sqlite",
+      "sqlite_sha256": "2021fa97598a34216fbdbe604817c7d5bfdb15819da55aabdbd68ab04e4e3d78",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/customer.csv": {
+          "size": 624,
+          "sha256": "2213e9c0e3f61f719cdd7f43706e4071759efd28d2dd50890e3ff85cb3695eb4"
+        },
+        "database_description/lineitem.csv": {
+          "size": 1560,
+          "sha256": "8e59e68f0122694f8e9a4008dccab1524717138ea2761fbbcfc631823b47101c"
+        },
+        "database_description/nation.csv": {
+          "size": 330,
+          "sha256": "d9e0722385c6fe1840f018db9ee73701db491e60121480a9b1fcbc83a0b8ca9f"
+        },
+        "database_description/orders.csv": {
+          "size": 740,
+          "sha256": "51396b00b58aa5535d97cedfcf7c138cbd18ffaa858d118dd019af1ccfbfdf3f"
+        },
+        "database_description/part.csv": {
+          "size": 558,
+          "sha256": "561548366723e6358e2f5163f86f37d9b7676ac4957a52324ac7dddfdf9b6d1a"
+        },
+        "database_description/partsupp.csv": {
+          "size": 674,
+          "sha256": "7ecf3df1c98296b2c93f46a62e0842927a8e515929d032c6e291ebd23ef6eeb9"
+        },
+        "database_description/region.csv": {
+          "size": 263,
+          "sha256": "41bdf88dd4daa83d9f1e1d4a7c624e02a969d27f6516c1fdec085e70f8ab8eb5"
+        },
+        "database_description/supplier.csv": {
+          "size": 587,
+          "sha256": "b45dff7e4b2eb8c116edeaf89a1fbba4d78ab64a6e3e4ed7bc1802b3dd4df1d9"
+        },
+        "retails.sqlite": {
+          "size": 1027735552,
+          "sha256": "2021fa97598a34216fbdbe604817c7d5bfdb15819da55aabdbd68ab04e4e3d78"
+        },
+        "schema.sql": {
+          "size": 3528,
+          "sha256": "43f02e1dff8cdb92040eb35b980df1c120982c3721bb1030af8945879ea73660"
+        }
+      }
+    },
+    "sales": {
+      "sqlite": "databases/sales/sales.sqlite",
+      "sqlite_sha256": "632673acfed3a90241f8992324755fdd5304d282fe26a97db551bab7dfafce8a",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/Customers.csv": {
+          "size": 313,
+          "sha256": "aa7e2b944c33f8b48fb1a82954a54373ff0d467ce0d07619468e26037a490053"
+        },
+        "database_description/Employees.csv": {
+          "size": 313,
+          "sha256": "10101cad0ab79f208059e8624b4ee546aeee1dccaa163d728b2b283888a0accb"
+        },
+        "database_description/Products.csv": {
+          "size": 302,
+          "sha256": "996c103c5cda6da369d27ba3f15a2161a69cb76a243cdd4c79ce9e7fb695ff8c"
+        },
+        "database_description/Sales.csv": {
+          "size": 427,
+          "sha256": "30ba58664ab581df3b0f1c8108393cf9c289b288a0cb0d5e94e4fc786bf34936"
+        },
+        "sales.sqlite": {
+          "size": 130338816,
+          "sha256": "632673acfed3a90241f8992324755fdd5304d282fe26a97db551bab7dfafce8a"
+        },
+        "schema.sql": {
+          "size": 1085,
+          "sha256": "97585e2809cf928e222ebb3413ed74bc65fa5e07484c807cd489430870102d15"
+        }
+      }
+    },
+    "sales_in_weather": {
+      "sqlite": "databases/sales_in_weather/sales_in_weather.sqlite",
+      "sqlite_sha256": "470eb5d25cd281042ef3ced349c2a2fbd7a6c16122a037f5ca391d4bac8a8f89",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/relation.csv": {
+          "size": 194,
+          "sha256": "7c258a7c2d1f69ec82a4190697825070b45debf1dfbea53b79b257d5cff232ea"
+        },
+        "database_description/sales_in_weather.csv": {
+          "size": 276,
+          "sha256": "f25ef01f1125bacd859de9b5769c141cb389ab315799888abece90149a8a5c39"
+        },
+        "database_description/weather.csv": {
+          "size": 2394,
+          "sha256": "cfc2a46e5c4d95635ab3ac092c5c36e399f220d2a54f21df85a197c6690c3bd6"
+        },
+        "sales_in_weather.sqlite": {
+          "size": 464236544,
+          "sha256": "470eb5d25cd281042ef3ced349c2a2fbd7a6c16122a037f5ca391d4bac8a8f89"
+        },
+        "schema.sql": {
+          "size": 931,
+          "sha256": "390beb59c2b1fae8a8549bfcadbc76b393a4dbc84fa7a03bca7fac235714820d"
+        }
+      }
+    },
+    "shakespeare": {
+      "sqlite": "databases/shakespeare/shakespeare.sqlite",
+      "sqlite_sha256": "c9557c1bafa039c420d8b87d5407f90d0a8c99f24f9129f9ea6b39024f0c788d",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/chapters.csv": {
+          "size": 556,
+          "sha256": "701997906cfa10fb45a50d6064feae5de1cecd110c06904562283a34cbb3a848"
+        },
+        "database_description/characters.csv": {
+          "size": 330,
+          "sha256": "1fbe6ed1c83e367047207d4e330ab8d00d99450952b9043a4ebcf438126cd131"
+        },
+        "database_description/paragraphs.csv": {
+          "size": 559,
+          "sha256": "6ce0f8fdd3b476d8c3ecf985ede2506a001f835904adfe02d6afe36e3716167b"
+        },
+        "database_description/works.csv": {
+          "size": 379,
+          "sha256": "4a1a3db9ed8768a66bacf9d177a6594847c15d7efa603be47f47a1b49ec4a949"
+        },
+        "schema.sql": {
+          "size": 1008,
+          "sha256": "ac4a16146dca999778295f8564e9476b372239c6357fe8da79893f7a436f4905"
+        },
+        "shakespeare.sqlite": {
+          "size": 12029952,
+          "sha256": "c9557c1bafa039c420d8b87d5407f90d0a8c99f24f9129f9ea6b39024f0c788d"
+        }
+      }
+    },
+    "shipping": {
+      "sqlite": "databases/shipping/shipping.sqlite",
+      "sqlite_sha256": "a6b4af6401c43aeb7f678ba18e3ebc5ba8708d4a98674be6095e3d9863f4f259",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/city.csv": {
+          "size": 398,
+          "sha256": "d4263ef4ce808f73e2ab586c13dc84500603bf0b4bb008369916503e20224a27"
+        },
+        "database_description/customer.csv": {
+          "size": 777,
+          "sha256": "55a2d764050dc7fbae33bb3165fe176f2cb73789f2fa1adf284d586e45bdb8e7"
+        },
+        "database_description/driver.csv": {
+          "size": 722,
+          "sha256": "c82c5070ab52a2e80591d8b787fe0f12c69bc24c45b5d260777cc16705e8186a"
+        },
+        "database_description/shipment.csv": {
+          "size": 745,
+          "sha256": "f46d184ea99e5da315c824dd8cbba7df2ae90a0d37fc6002543ad802280c4ee5"
+        },
+        "database_description/truck.csv": {
+          "size": 525,
+          "sha256": "f36bcdf51604d780c5cd7a770a2e23c46923e38f6ec739616b7b74fc40eef19d"
+        },
+        "schema.sql": {
+          "size": 1202,
+          "sha256": "9fcfe3313449f8113b1fd17c19cfa0b574d0647562ab5d37aad60bbcf2df6259"
+        },
+        "shipping.sqlite": {
+          "size": 131072,
+          "sha256": "a6b4af6401c43aeb7f678ba18e3ebc5ba8708d4a98674be6095e3d9863f4f259"
+        }
+      }
+    },
+    "shooting": {
+      "sqlite": "databases/shooting/shooting.sqlite",
+      "sqlite_sha256": "9d96c60a9ef532f6c02b942ac5691eda753937324ddedd2dae7a131185cae82b",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/Incidents.csv": {
+          "size": 380,
+          "sha256": "4480289dbf3eba80307c681969efdc708913e1a0e83550e57ab72cd0832cf163"
+        },
+        "database_description/officers.csv": {
+          "size": 306,
+          "sha256": "2393815b853e2e97d6d906d6cf095fe53dcf49e589d20aa9a26b4099bed0a6e5"
+        },
+        "database_description/subjects.csv": {
+          "size": 306,
+          "sha256": "2393815b853e2e97d6d906d6cf095fe53dcf49e589d20aa9a26b4099bed0a6e5"
+        },
+        "schema.sql": {
+          "size": 1018,
+          "sha256": "b6529d2bf68eeb1adc349f5db4aeb1bbde24a322128e28180e0d326ac6264126"
+        },
+        "shooting.sqlite": {
+          "size": 180224,
+          "sha256": "9d96c60a9ef532f6c02b942ac5691eda753937324ddedd2dae7a131185cae82b"
+        }
+      }
+    },
+    "simpson_episodes": {
+      "sqlite": "databases/simpson_episodes/simpson_episodes.sqlite",
+      "sqlite_sha256": "777172b55c622b0106dc4e0a03a1c1af61a0413d0a358f40e6210b8f0ca64f4d",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/Award.csv": {
+          "size": 785,
+          "sha256": "29aabe1763e9a948065d477a17407587207038bdaaf6e027ee5c4ec81096c177"
+        },
+        "database_description/Character_Award.csv": {
+          "size": 194,
+          "sha256": "a8038e35d91218ae45f35baa1e69a0e544c6d08633b231ffc6badea6b74d9f30"
+        },
+        "database_description/Credit.csv": {
+          "size": 463,
+          "sha256": "5a06862708d4ad4264854c2bbf533e28ff76cceef303bb016a5e7f122cb12302"
+        },
+        "database_description/Episode.csv": {
+          "size": 864,
+          "sha256": "430e102438986c0c1c4e61a58dbe49ac510ee927092315bab37faa0187dc8980"
+        },
+        "database_description/Keyword.csv": {
+          "size": 182,
+          "sha256": "23977cc00f488f022c86b42ba2c67527fdf0e8b8c52ed5259fc9ed45ab34215c"
+        },
+        "database_description/Person.csv": {
+          "size": 532,
+          "sha256": "c59b635e4116bf558ad03c73754ee07616b0ef845adf1692dfc3934f0f961889"
+        },
+        "database_description/Vote.csv": {
+          "size": 585,
+          "sha256": "c7c5e81d9a5972b04ad221de862fbdf9f53f2de48500d672a46d03e05278fb1d"
+        },
+        "schema.sql": {
+          "size": 1782,
+          "sha256": "5eed7f6cb44e54b901595fc2989483a9dedb3ea81f7600d00914ea660a263962"
+        },
+        "simpson_episodes.sqlite": {
+          "size": 753664,
+          "sha256": "777172b55c622b0106dc4e0a03a1c1af61a0413d0a358f40e6210b8f0ca64f4d"
+        }
+      }
+    },
+    "soccer_2016": {
+      "sqlite": "databases/soccer_2016/soccer_2016.sqlite",
+      "sqlite_sha256": "84651eed21dbfae9f36a15697a5df81f3cb6ad78740f7301096e99dd7c4c06d5",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/Ball_by_Ball.csv": {
+          "size": 1211,
+          "sha256": "c83a8e9bc0b22e8c350f2a2ad6c74000ca60c3beba71eb7004335518d220767e"
+        },
+        "database_description/Batsman_Scored.csv": {
+          "size": 458,
+          "sha256": "ecfeec66718d7e495c4527afef93b7f5f47a1ec557e561ef248385541aa4965e"
+        },
+        "database_description/Batting_Style.csv": {
+          "size": 204,
+          "sha256": "c78f4b082b161121d4452ed54651c4e512a500bf2d3c928cad4d4581eaf15b25"
+        },
+        "database_description/Bowling_Style.csv": {
+          "size": 193,
+          "sha256": "b83b91f1b811fd03f2e285c8bc59bd18fce279b989ef011b2daa8b6353e65462"
+        },
+        "database_description/City.csv": {
+          "size": 209,
+          "sha256": "41f196ca2b8570a27d4f0f6f74bea7df48a1ae9608c6fe5c0f24f288add114b4"
+        },
+        "database_description/Country.csv": {
+          "size": 180,
+          "sha256": "78c6b73a02a9710ca8e3e611143ef6757c7fd4e6841eeaf8f8105c940686ffc6"
+        },
+        "database_description/Extra_Runs.csv": {
+          "size": 519,
+          "sha256": "6c62aa3540151aed8dc71973a241d46275b5db0c8c54415c53841e3e4155107e"
+        },
+        "database_description/Extra_Type.csv": {
+          "size": 178,
+          "sha256": "1ecc568d46d0e16d54435f2c6bd0bdc1d19e306f9b8e32e9b926dfe33e590ee3"
+        },
+        "database_description/Match.csv": {
+          "size": 1454,
+          "sha256": "517216d743da2f6fa8174811d56759f7a8d051c99c870ecc580c516b70a90e1b"
+        },
+        "database_description/Out_Type.csv": {
+          "size": 166,
+          "sha256": "828abf5270210bd031049a70b4d16e8ad00b0a5086dd2a629b54b8d1cad4f106"
+        },
+        "database_description/Outcome.csv": {
+          "size": 187,
+          "sha256": "7312274909589e2413ac43e81d3e9f1d6e4f7ebd732047c3531a7e45e04f3c8b"
+        },
+        "database_description/Player.csv": {
+          "size": 448,
+          "sha256": "86227795f6b601a7077e84226b7665ad5ddd44a1398601066a9601fc8584b2fc"
+        },
+        "database_description/Player_Match.csv": {
+          "size": 392,
+          "sha256": "3f3873e19e37b4c787ec77ad8c8acc3c175310ec532855cc12b60f3b78ca76db"
+        },
+        "database_description/Rolee.csv": {
+          "size": 189,
+          "sha256": "4d3b1c548555fe9bdbb4f2f8d50a47f858d5b132e8df86f668a7a04ebb4884df"
+        },
+        "database_description/Season.csv": {
+          "size": 886,
+          "sha256": "12a9f1e8d8e7f059fb835037e80f61fd7a9bb023ca53ff882c7e3170c6df9753"
+        },
+        "database_description/Team.csv": {
+          "size": 175,
+          "sha256": "6e7d961d45d959fe03b84d3bd595dda65454657317fa33cae5de65d1b02080db"
+        },
+        "database_description/Toss_Decision.csv": {
+          "size": 183,
+          "sha256": "780e9867e42cc4c36c80b3873c6eaf855185bd04011c47242b13e1af406ff750"
+        },
+        "database_description/Umpire.csv": {
+          "size": 270,
+          "sha256": "54b29dd33aa8e4995d2b6d65bc0cf7c6b0bcc99bdc5ad3b5a017b2b69db261d4"
+        },
+        "database_description/Venue.csv": {
+          "size": 254,
+          "sha256": "4e05af44767505b7b5348d2c2f48fd85eeea56d051f45f042ea02c1f5844acb1"
+        },
+        "database_description/Wicket_Taken.csv": {
+          "size": 491,
+          "sha256": "68b6d8960008e1edce2035db74032148b6a530e23e3860f486b28611611dc5e8"
+        },
+        "database_description/Win_By.csv": {
+          "size": 185,
+          "sha256": "b43de75f91d70d9157b016564df949d5e5ac53ce2bf1c1d51d1877bbef51a27f"
+        },
+        "schema.sql": {
+          "size": 5090,
+          "sha256": "eddc2ca5a4225d28ed64c0e20cbbf82f2fc2d7f45bd4bad2d256db1374e300f2"
+        },
+        "soccer_2016.sqlite": {
+          "size": 17170432,
+          "sha256": "84651eed21dbfae9f36a15697a5df81f3cb6ad78740f7301096e99dd7c4c06d5"
+        }
+      }
+    },
+    "social_media": {
+      "sqlite": "databases/social_media/social_media.sqlite",
+      "sqlite_sha256": "5b085c690554b800656b847cd170411bf0a0e26840c106c3f0813b1107d4f78f",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/location.csv": {
+          "size": 253,
+          "sha256": "5097bf513ee073ec67ad678d03d946e253136282c1cc3bbc7df206381777b193"
+        },
+        "database_description/twitter.csv": {
+          "size": 1205,
+          "sha256": "418220c370f616cb921e01ed6f190424c27989baa71847c2da1ba56cbca32632"
+        },
+        "database_description/user.csv": {
+          "size": 181,
+          "sha256": "c0503d34642df333a1f4e7c35b37341f5b7d3ca6b3c4686e1c14197862707364"
+        },
+        "schema.sql": {
+          "size": 808,
+          "sha256": "c090535540fed1548f439cd88f6b2e17561c95f5fe95e5b0196e689dcbc21997"
+        },
+        "social_media.sqlite": {
+          "size": 69132288,
+          "sha256": "5b085c690554b800656b847cd170411bf0a0e26840c106c3f0813b1107d4f78f"
+        }
+      }
+    },
+    "software_company": {
+      "sqlite": "databases/software_company/software_company.sqlite",
+      "sqlite_sha256": "21b00d9d2b3bf20af55597c5e844223340ae35efb034797b34100681827e2ca2",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/Customers.csv": {
+          "size": 734,
+          "sha256": "fb0aceca1eea96996bea4e98b5cb6958aadc3c4c5acaeedb7124743da568cd71"
+        },
+        "database_description/Demog.csv": {
+          "size": 710,
+          "sha256": "fd5e4a38b29b3a5abed22cd7f6a8d0db0345e7e906078a02d88d946cf7a6a36f"
+        },
+        "database_description/Mailings1_2.csv": {
+          "size": 512,
+          "sha256": "97b7cf7f5af2d92c352ab713bb13e5359920f2202866cb7eef869a1158ef5c11"
+        },
+        "database_description/Sales.csv": {
+          "size": 273,
+          "sha256": "781e729bd82976ebddbc89cf2ffda3f714927fa10379c426b04dd75830f3ecdb"
+        },
+        "database_description/mailings3.csv": {
+          "size": 497,
+          "sha256": "5c6d0ab70308f831b314a876847f5784f4350eeea3547cf593e0fb383c8af2f0"
+        },
+        "schema.sql": {
+          "size": 1507,
+          "sha256": "a79401be50ecbd003522c3c3a97be5a193c395f805bf96b4524013fddba3769f"
+        },
+        "software_company.sqlite": {
+          "size": 342118400,
+          "sha256": "21b00d9d2b3bf20af55597c5e844223340ae35efb034797b34100681827e2ca2"
+        }
+      }
+    },
+    "student_loan": {
+      "sqlite": "databases/student_loan/student_loan.sqlite",
+      "sqlite_sha256": "8dac8a8757e66599716907071ebdfb20bfd1d06b90d9cecc945dd5a040a0f3b6",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/bool.csv": {
+          "size": 95,
+          "sha256": "1e5b93628a586c71191f6537daac75b2fa175f1a9c695b4eff485d408864330e"
+        },
+        "database_description/disabled.csv": {
+          "size": 128,
+          "sha256": "0bb110b06f97ffed2d5def044333be158e4f4e52fd9a3ff187d12f888b897933"
+        },
+        "database_description/enlist.csv": {
+          "size": 200,
+          "sha256": "8e1c5b515288f44bf2bbbe42286e178dba52940a323667c93fc7ccf3b982df3e"
+        },
+        "database_description/enrolled.csv": {
+          "size": 129,
+          "sha256": "a79ff021df5fd6822a4044522afdb58b4bb6d8f58fd24b0d43cc11673b013171"
+        },
+        "database_description/filed_for_bankruptcy.csv": {
+          "size": 132,
+          "sha256": "0f1a751a01f8ed0fcf7b82404518a573c540dfc7ab7a4c6b2673fa0c0af3d75b"
+        },
+        "database_description/longest_absense_from_school.csv": {
+          "size": 221,
+          "sha256": "202b25625d53f092243cd5e3c36c5877752da27a4148f28463efb144bc0ec229"
+        },
+        "database_description/male.csv": {
+          "size": 195,
+          "sha256": "6bdba2e6f03f7c7d0817d184e844d5636b30ccf330a1a50f776edaeef254ca29"
+        },
+        "database_description/no_payment_due.csv": {
+          "size": 263,
+          "sha256": "758d9cbee2e460a8f870d4c0e1f933a69510e938b45f1b3629fff215df35e6c6"
+        },
+        "database_description/person.csv": {
+          "size": 109,
+          "sha256": "b4ae7d3cda2ba8c0b602c86f2a56ba8e86b2f4970d46e2aadbcb45ccf62d7020"
+        },
+        "database_description/unemployed.csv": {
+          "size": 123,
+          "sha256": "bdaa97ec3cced1ce9f521ec0573fe0970a1b75aeed391d67ff0c65ab4a762ecb"
+        },
+        "schema.sql": {
+          "size": 1918,
+          "sha256": "30b447a30c68839c1fb367f9d8885e6c43f3ea88e6f4fa3ace9eb980a4fed89e"
+        },
+        "student_loan.sqlite": {
+          "size": 307200,
+          "sha256": "8dac8a8757e66599716907071ebdfb20bfd1d06b90d9cecc945dd5a040a0f3b6"
+        }
+      }
+    },
+    "superstore": {
+      "sqlite": "databases/superstore/superstore.sqlite",
+      "sqlite_sha256": "6090a5d5214c49b4eb41ab793e87c370bf54973febe6a017d569c6d0c245ab77",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/central_superstore.csv": {
+          "size": 1213,
+          "sha256": "18a71f6e3884eb1b2713bc9efb7af86a128d5b8a83ff9278adcbbfffadf3327e"
+        },
+        "database_description/east_superstore.csv": {
+          "size": 1215,
+          "sha256": "825f0d3b76d5e26859d477b34fc40cf0f758c29d70eafa39581900e70460998b"
+        },
+        "database_description/people.csv": {
+          "size": 710,
+          "sha256": "4fabc0f026ee739e378bfc218863784a07b229feab808460cedadad1cbe03ee9"
+        },
+        "database_description/product.csv": {
+          "size": 598,
+          "sha256": "3115e30f9458da59c6f82dad1786cba1da651949e917d368c4b38a7a001dfcde"
+        },
+        "database_description/south_superstore.csv": {
+          "size": 1219,
+          "sha256": "54d2036ff7d7137e12630d3d4015c38e7351a6c1c5ee6dd79305ba88457b3b8a"
+        },
+        "database_description/west_superstore.csv": {
+          "size": 1214,
+          "sha256": "7a5257c683bf1e3fe6d69fef97e25dbf6f0451ba3def67e4eb01ec0b31985bad"
+        },
+        "schema.sql": {
+          "size": 2518,
+          "sha256": "2b0306bd7a19f76bd8781e448e0aee5ad04fa8ecfc945cba48a12a2a55395182"
+        },
+        "superstore.sqlite": {
+          "size": 6631424,
+          "sha256": "6090a5d5214c49b4eb41ab793e87c370bf54973febe6a017d569c6d0c245ab77"
+        }
+      }
+    },
+    "synthea": {
+      "sqlite": "databases/synthea/synthea.sqlite",
+      "sqlite_sha256": "7803821b0e4f7e88dfb89461d85d3c6e0e4cfe31a9c6fd979d07fa5b735bffd4",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/all_prevalences.csv": {
+          "size": 598,
+          "sha256": "c0aba0067877dc217dfc36ec03e8315111009d447a3c05a09c52fe3be99a2ee5"
+        },
+        "database_description/allergies.csv": {
+          "size": 406,
+          "sha256": "05500dfacafc35d83a5ac582d6e062f17493af59c53bb27737f62ce756f05379"
+        },
+        "database_description/careplans.csv": {
+          "size": 595,
+          "sha256": "08df5a80dd2beb4d625c3c26fb31f1663a4c426b65c8e93563b3311e0065310c"
+        },
+        "database_description/claims.csv": {
+          "size": 399,
+          "sha256": "4dc1b6f3c8794e87ad31bc97981013f5a10bbb7aeffb59161cfd7909ad6b9fbc"
+        },
+        "database_description/conditions.csv": {
+          "size": 362,
+          "sha256": "0279e2e6c66e3fe42b18585f4f960341cfb94b610580cc1e3a34046970c52533"
+        },
+        "database_description/encounters.csv": {
+          "size": 441,
+          "sha256": "db04db30602f6436ebc139795ce8926b23badf9057dc0b004cc71ad6495166a5"
+        },
+        "database_description/immunizations.csv": {
+          "size": 305,
+          "sha256": "ef7b63d581f8b83f7928abbe7d2325034840317f86c894187a1b333125ead0e5"
+        },
+        "database_description/medications.csv": {
+          "size": 551,
+          "sha256": "ca9564d3d396e56b112cd43e75012c4252bbedee5f260796676198b453c4761a"
+        },
+        "database_description/observations.csv": {
+          "size": 567,
+          "sha256": "c272157dd123aee501ccd343127d9171cabcf8067607f293f181f294fe11621c"
+        },
+        "database_description/patients.csv": {
+          "size": 1386,
+          "sha256": "f2ece5502ba028a1ee5aefde6e4a6ccb326b35f97da2ebb705b6cb444f6dfc14"
+        },
+        "database_description/procedures.csv": {
+          "size": 458,
+          "sha256": "7ce6d67898d44e9de40761beffc094451a03b07fa065cd0a7b7d2d89df61369a"
+        },
+        "schema.sql": {
+          "size": 3676,
+          "sha256": "339509f2b5eaaf1530481ebe81b7bc6b70cc8982d9724a68b636df4e73fa92b4"
+        },
+        "synthea.sqlite": {
+          "size": 38637568,
+          "sha256": "7803821b0e4f7e88dfb89461d85d3c6e0e4cfe31a9c6fd979d07fa5b735bffd4"
+        }
+      }
+    },
+    "talkingdata": {
+      "sqlite": "databases/talkingdata/talkingdata.sqlite",
+      "sqlite_sha256": "a195526a8824c48ebdb1f0e5ddf5019d467a377022d52bda6b886936b09c1a50",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/app_all.csv": {
+          "size": 100,
+          "sha256": "de97e21a3e9f35b4fa29dbb652822ccad95cfc6a99d3164695d6305003c3b91c"
+        },
+        "database_description/app_events.csv": {
+          "size": 370,
+          "sha256": "db4c8ddf67cdd66b1e9fed834ced139c1ed0ed36b70666992c4f77db80364971"
+        },
+        "database_description/app_events_relevant.csv": {
+          "size": 168,
+          "sha256": "d5a3e836997fccb7bfa1f5fb412be3cc07d802f7d2c4f298de782cc16c28eee2"
+        },
+        "database_description/app_labels.csv": {
+          "size": 226,
+          "sha256": "568e8c179c1353477ca82e9260f01ee652469e9a216fdcd3c507f233d8123f28"
+        },
+        "database_description/events.csv": {
+          "size": 378,
+          "sha256": "ad3ed11884cf46f5a807c832f5f8936786ebe508cfcb60c2a55796c835329117"
+        },
+        "database_description/events_relevant.csv": {
+          "size": 184,
+          "sha256": "fbdfcbcb7eea0155ee040bfad25bbae701dcf5fa44506a176e550ef8a28d3b8a"
+        },
+        "database_description/gender_age.csv": {
+          "size": 298,
+          "sha256": "6777a33ec8c71042522a7af641ad0beaea73f605e7a79eba236b956ad98eeb00"
+        },
+        "database_description/gender_age_test.csv": {
+          "size": 103,
+          "sha256": "15504aabe2fd49ad03bfbde449dbb98d8804b7da6652e36afb14ac3f28e0c02a"
+        },
+        "database_description/gender_age_train.csv": {
+          "size": 150,
+          "sha256": "56a6bde652a0ef51e6b2efcf6d3c706ca24b291beb8acb53637ff177c3742c5c"
+        },
+        "database_description/label_categories.csv": {
+          "size": 166,
+          "sha256": "5f997eb0b0a1f13b3879ad5763b1ea3ae7b5b9d9d026f5427dc3aff21a3b0f3e"
+        },
+        "database_description/phone_brand_device_model2.csv": {
+          "size": 440,
+          "sha256": "0e52b01525076ab9d1939a8ef072853d04317cd75912d49091a004a7d0c4b201"
+        },
+        "database_description/sample_submission.csv": {
+          "size": 287,
+          "sha256": "1b165781b7710b87cf181a13f5c03f44789975b3e9310c1e4f00cdcbe2e1c386"
+        },
+        "schema.sql": {
+          "size": 2980,
+          "sha256": "ca9f42f8ab2fe9ac47a7622ea9924a71865786e2d27de471cfdd0088690bb716"
+        },
+        "talkingdata.sqlite": {
+          "size": 1903886336,
+          "sha256": "a195526a8824c48ebdb1f0e5ddf5019d467a377022d52bda6b886936b09c1a50"
+        }
+      }
+    },
+    "trains": {
+      "sqlite": "databases/trains/trains.sqlite",
+      "sqlite_sha256": "5ff21e3769ac341aec4b58d8c3e2fc5215688958cc2c0a82132223eeb124d724",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/cars.csv": {
+          "size": 1035,
+          "sha256": "e1e8d387635a77fa2da1b2da5e23a1285b889d0b1b4418d161aaf6429e32f431"
+        },
+        "database_description/trains.csv": {
+          "size": 219,
+          "sha256": "3f558760990f29237d4e1e668df7d7dec0edc04c01493f89a90f6b8adedf3b34"
+        },
+        "schema.sql": {
+          "size": 552,
+          "sha256": "1914b0b155bc35e1f6102a998b6f5c05590413ba837e6ebb65b2756a22d9b2b7"
+        },
+        "trains.sqlite": {
+          "size": 5070848,
+          "sha256": "5ff21e3769ac341aec4b58d8c3e2fc5215688958cc2c0a82132223eeb124d724"
+        }
+      }
+    },
+    "university": {
+      "sqlite": "databases/university/university.sqlite",
+      "sqlite_sha256": "295afab81225bea2df72f5b779e4da0b6c5fb691ff8f7e9f448ed20e54555e18",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/country.csv": {
+          "size": 191,
+          "sha256": "8999fd5e369e6cd00c2599351767f6f2366168c0577b3560961b79c7f4cb3bba"
+        },
+        "database_description/ranking_criteria.csv": {
+          "size": 282,
+          "sha256": "a607d52df0b7afd0cc090a383c506f93e3736ebea9958ec3b5247cda4f9c4a20"
+        },
+        "database_description/ranking_system.csv": {
+          "size": 209,
+          "sha256": "f336676ce445c6b4f2909270bffec46be225ff5f8df725aca5f52fdd5f33035f"
+        },
+        "database_description/university.csv": {
+          "size": 270,
+          "sha256": "067675f1655db47b127508bdb99535635eddde143d2ce3486fa1ac24adb859a9"
+        },
+        "database_description/university_ranking_year.csv": {
+          "size": 285,
+          "sha256": "b6b2b55cb8be825994b7611d789192e5052d735288bba6679672cfde223f5923"
+        },
+        "database_description/university_year.csv": {
+          "size": 761,
+          "sha256": "cca18a4b447eed487b29257be7cb8ef3e68d74cf3d2bafbda79d1ad3a3f87abd"
+        },
+        "schema.sql": {
+          "size": 1549,
+          "sha256": "c68fb55ab1445618f2dd3aa86eba2eab3c8905eed2f8adbdd23c2084755265ba"
+        },
+        "university.sqlite": {
+          "size": 630784,
+          "sha256": "295afab81225bea2df72f5b779e4da0b6c5fb691ff8f7e9f448ed20e54555e18"
+        }
+      }
+    },
+    "video_games": {
+      "sqlite": "databases/video_games/video_games.sqlite",
+      "sqlite_sha256": "d45a2b2e9014c1bac97ab0a94ca71a3d17632f046e48e3766134d01f5e155641",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/game.csv": {
+          "size": 342,
+          "sha256": "b115f6598b1e1a353c36f0d52da047c69b895cb07f59270d01698e39da11847b"
+        },
+        "database_description/game_platform.csv": {
+          "size": 325,
+          "sha256": "bac84172100df701fb9be076919a5872d3a13ff9cf5a374934619d64ad76ef75"
+        },
+        "database_description/game_publisher.csv": {
+          "size": 418,
+          "sha256": "d6be4fcc529f35a64041bbc9eab6139dc7031cca8f6ad3e59a5482861c2bebea"
+        },
+        "database_description/genre.csv": {
+          "size": 581,
+          "sha256": "9c8a6cf4290824deebad4565a58875115b84cee9e7a99101a8279e255a36c058"
+        },
+        "database_description/platform.csv": {
+          "size": 558,
+          "sha256": "f8c63efd5862c599a2f4620c4b7e66b095fb96c6fb04bf60dfdd4c4377f98ce3"
+        },
+        "database_description/publisher.csv": {
+          "size": 598,
+          "sha256": "9029d782ce65bc753d9d555b44fbcac8b98dd4096014f343c3625c7cf36306a0"
+        },
+        "database_description/region.csv": {
+          "size": 166,
+          "sha256": "33b290a99e5830571c126c7ab049e4058322c876400e1e520af471303969b9ce"
+        },
+        "database_description/region_sales.csv": {
+          "size": 414,
+          "sha256": "dbb3b0d4a5c23312360b9b7b968deda1421ffa35a58564636bb7cc809deeb273"
+        },
+        "schema.sql": {
+          "size": 1599,
+          "sha256": "8bf40d5fbe17c68eedbb32ae1a2396842696ad8d95357666311cfadebd5bfae1"
+        },
+        "video_games.sqlite": {
+          "size": 2547712,
+          "sha256": "d45a2b2e9014c1bac97ab0a94ca71a3d17632f046e48e3766134d01f5e155641"
+        }
+      }
+    },
+    "works_cycles": {
+      "sqlite": "databases/works_cycles/works_cycles.sqlite",
+      "sqlite_sha256": "5a5968b86a2de3cf521294eca7cdc54887830b765e8ca7ab0b103d0f1d7daf1b",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/Address.csv": {
+          "size": 969,
+          "sha256": "4de5b8960958634dff450450a0294b5bb442cdc62297c7e8568e1fe403c6a99f"
+        },
+        "database_description/AddressType.csv": {
+          "size": 497,
+          "sha256": "c6da68477e78704190d4db8af46fbc521cb90725c055a1e11e42d63ccf53da17"
+        },
+        "database_description/BillOfMaterials.csv": {
+          "size": 1169,
+          "sha256": "9a269d6d466685537f060d7469cd432d3077a5cb6984457e6cc3f50c2726d790"
+        },
+        "database_description/BusinessEntity.csv": {
+          "size": 479,
+          "sha256": "ab0bed53e3c823a45786bff96e8bfbaf4a89e85cc8eecfa26bd3633eb2b77623"
+        },
+        "database_description/BusinessEntityAddress.csv": {
+          "size": 525,
+          "sha256": "0a96f2e3004900194a7bcc975778ea5b3327137324c785421df16b5774b519c7"
+        },
+        "database_description/BusinessEntityContact.csv": {
+          "size": 551,
+          "sha256": "85ff1a12895d19069f68ff2f4acccf1cacb79dcbdfb1d327576e80c3b481011a"
+        },
+        "database_description/ContactType.csv": {
+          "size": 314,
+          "sha256": "88e2d10e569f506ca854b5b5bdb84a0b3a7258e114993350937e503fda141bc4"
+        },
+        "database_description/CountryRegion.csv": {
+          "size": 356,
+          "sha256": "0d22cfe9798c44b443acabda01354bcd12c5f7184530205e5e166062f525f788"
+        },
+        "database_description/CountryRegionCurrency.csv": {
+          "size": 374,
+          "sha256": "a1cd69f61904c4c454b8dbc7c991ef70c31dab6ac47e83f4fb13dfa6ad62d551"
+        },
+        "database_description/CreditCard.csv": {
+          "size": 493,
+          "sha256": "bbd4e6e75c863c428054c27001579eebef2bd0cb8547d190aa76f012324b1121"
+        },
+        "database_description/Culture.csv": {
+          "size": 330,
+          "sha256": "f0cfbb88d3ea7b261fa90f44d4f6087ac9f47c095e634acee33dad0039b5f66a"
+        },
+        "database_description/Currency.csv": {
+          "size": 290,
+          "sha256": "30ef47c84e5a922bdc62c369d2c54a4fda3abb21e701dfcc75cf96c877b28890"
+        },
+        "database_description/CurrencyRate.csv": {
+          "size": 696,
+          "sha256": "1c146f9c5aff9566f2906cca6083400abfec037da4e7c890c52019cea99edb1f"
+        },
+        "database_description/Customer.csv": {
+          "size": 786,
+          "sha256": "1f35c837426d32e367377d73cadb3af4f501457ff1159d17c9d36488f12e1551"
+        },
+        "database_description/Department.csv": {
+          "size": 383,
+          "sha256": "58cfde0eb84765491e63aa57f470712c910d29c52c00b6ff4e77028dfce38252"
+        },
+        "database_description/Document.csv": {
+          "size": 1311,
+          "sha256": "e7ffc15c3fdb1b9e6ae6ce45e18b7e25c615e76c6713b79e3bba0c2a28519ed4"
+        },
+        "database_description/EmailAddress.csv": {
+          "size": 558,
+          "sha256": "e31b1ee456352eb0effdd84d79c52285271092a7102856643ce13b22d655e416"
+        },
+        "database_description/Employee.csv": {
+          "size": 1566,
+          "sha256": "2f68432a677011b31726acdca674aaaf4572f0054180bc67f9af0cd82e28ec6e"
+        },
+        "database_description/EmployeeDepartmentHistory.csv": {
+          "size": 590,
+          "sha256": "60bc98d591759aecd52ad44120ef8f0f006b9150b5b8f21c1207bc7ad2e582b1"
+        },
+        "database_description/EmployeePayHistory.csv": {
+          "size": 483,
+          "sha256": "62a195fe333815f2e98367ed1cd17da67be670f2565cf057a545fb4abf7a046f"
+        },
+        "database_description/JobCandidate.csv": {
+          "size": 416,
+          "sha256": "c980081891b0f1620fd211dc5c934ddade8b8373f0899dbe2facce5d8ab64682"
+        },
+        "database_description/Location.csv": {
+          "size": 483,
+          "sha256": "5e434a125c039f32e1572d97ed48f18d662097b92c479970e05576691fbc974c"
+        },
+        "database_description/Password.csv": {
+          "size": 572,
+          "sha256": "d08a3a3135b63c548420685c4acaa4ffb283119ec88ee53aa88886c9524a5f35"
+        },
+        "database_description/Person.csv": {
+          "size": 1614,
+          "sha256": "f4ac174e01a9df737104254ca86ea7b24893012c496e33d98ae0c49432b58da4"
+        },
+        "database_description/PersonCreditCard.csv": {
+          "size": 338,
+          "sha256": "923fed9edddad263d247db133c69596ef88e25277347852edbd8c0a6bd35500e"
+        },
+        "database_description/PhoneNumberType.csv": {
+          "size": 351,
+          "sha256": "db41e48bf6de3ed5a2c86241b4825ed1b344fbf6ea763e6ff26a9904135e33c4"
+        },
+        "database_description/Product.csv": {
+          "size": 2141,
+          "sha256": "db0f65147fdf5f7c7b9a3b5412ec8ed4cf1370b065f7e550d8d56fb47f3ab7f7"
+        },
+        "database_description/ProductCategory.csv": {
+          "size": 435,
+          "sha256": "925c678526d9e2e74e9c63261b3c63191e9cdb301c2962ccf50a68749101311b"
+        },
+        "database_description/ProductCostHistory.csv": {
+          "size": 413,
+          "sha256": "63a75cd92e3ca1bd910b4f76a8f155d4c0b30d6ad48760877655bb2deb4a5e2e"
+        },
+        "database_description/ProductDescription.csv": {
+          "size": 458,
+          "sha256": "d3c3681fc45798889d80abf96530ffdf477e95aaad4d49e42e93c2db4546afaf"
+        },
+        "database_description/ProductDocument.csv": {
+          "size": 370,
+          "sha256": "77ae96f2277a2cd4e25739b004b226e53a59a88b610023cd2143ad32c20b4bbc"
+        },
+        "database_description/ProductInventory.csv": {
+          "size": 677,
+          "sha256": "a9ed86ff0fdbe9a44693cfadf78fb2a0de05e6e80b06a07399ba1824d42d192a"
+        },
+        "database_description/ProductListPriceHistory.csv": {
+          "size": 377,
+          "sha256": "671f2e016e1e2eab0a22f5ad796eb092618860a8ce96823cf8d7fd785d8e494d"
+        },
+        "database_description/ProductModel.csv": {
+          "size": 593,
+          "sha256": "490ef85280b3f485a436c41c7891b7368aa3943063a70bfd2d73a68f21c604e4"
+        },
+        "database_description/ProductModelProductDescriptionCulture.csv": {
+          "size": 424,
+          "sha256": "2cb54ab9a6d18c1f8042e03298eae4aed0638dcab10f740c6e12625a0e0bdba0"
+        },
+        "database_description/ProductPhoto.csv": {
+          "size": 742,
+          "sha256": "f60be344a1ec4960933cfd8a5d1cfedba4b40cfdfeb4f4e7fb60925f946db00b"
+        },
+        "database_description/ProductProductPhoto.csv": {
+          "size": 521,
+          "sha256": "4ab7c13797007a96d9f378f2f979570d66053b9569f5bcecd14707f94983d26a"
+        },
+        "database_description/ProductReview.csv": {
+          "size": 677,
+          "sha256": "b0467d9d1997d2c21702b680dd0d7fb4525f34543e1106b8d506440e2825387c"
+        },
+        "database_description/ProductSubcategory.csv": {
+          "size": 536,
+          "sha256": "2870e451b56d76ebeaa3bbf0f06e63e8d8d61941221eab8ef95a817de8c0ed8d"
+        },
+        "database_description/ProductVendor.csv": {
+          "size": 1197,
+          "sha256": "8b5ef94a48f03866e6b1ca9765552fde7bdf6eb733ec2e3dfbc6f2593b73f996"
+        },
+        "database_description/PurchaseOrderDetail.csv": {
+          "size": 759,
+          "sha256": "a41f369ebf96bfe6ad98cbe18f4b2e19a54d9bb6e1e8711505af771409bb7cb9"
+        },
+        "database_description/PurchaseOrderHeader.csv": {
+          "size": 1196,
+          "sha256": "b71977fea83dc4ca9a3849e4a74b1648c3fe3a730ec6151c5df8207681de4858"
+        },
+        "database_description/SalesOrderDetail.csv": {
+          "size": 444,
+          "sha256": "e7858ba69b5414a2e233daccd8f7eee9599dd287c2dfccb6e46b72b8b5db8f6f"
+        },
+        "database_description/SalesOrderHeader.csv": {
+          "size": 1053,
+          "sha256": "3e86a0ef370d787c85ce302b3507d885134ea108dcc4cddaaf6e36dd78910f21"
+        },
+        "database_description/SalesOrderHeaderSalesReason.csv": {
+          "size": 322,
+          "sha256": "e76b71b7b138571c62b9f90841897e69745dcf0c760949eda9f1a99b8c8a8f2a"
+        },
+        "database_description/SalesPerson.csv": {
+          "size": 877,
+          "sha256": "2472d7ad4e2bf66d001cc5db0d3e149095fab1a4f44dafc95144be5f60b84ea4"
+        },
+        "database_description/SalesPersonQuotaHistory.csv": {
+          "size": 477,
+          "sha256": "10e8788df0d98edc391c9f7646c3de490890fffd2e72bcd9241e795f8fada35c"
+        },
+        "database_description/SalesReason.csv": {
+          "size": 354,
+          "sha256": "38ef3ba4072bce006e9747827fc18983ce32345b902480cf21053f3fc09c7923"
+        },
+        "database_description/SalesTaxRate.csv": {
+          "size": 843,
+          "sha256": "10e2b343562dded4e11975c5e1b3cb4e345f374e4827d6f8b92aac7bc90ce44f"
+        },
+        "database_description/SalesTerritory.csv": {
+          "size": 888,
+          "sha256": "a008075aac49de58334c02e180c66155cd030c4d436c746a7da0268454522874"
+        },
+        "database_description/SalesTerritoryHistory.csv": {
+          "size": 615,
+          "sha256": "1e00957299822fd90cc05e76ec8a55bb76d925ed51a727e7c8e9d77500425af6"
+        },
+        "database_description/ScrapReason.csv": {
+          "size": 314,
+          "sha256": "6d7e39b681060c10039e791365873257cce93486d7e73450955f3d5dde4f4e62"
+        },
+        "database_description/Shift.csv": {
+          "size": 366,
+          "sha256": "cc425b3fce2eef2263e458c261decbf014d9dceb5471ace6e38486d55bca30f9"
+        },
+        "database_description/ShipMethod.csv": {
+          "size": 518,
+          "sha256": "91972a16573bfb65b0e779a57d22fa47ad1968755a20f8edc4471fe27fe06725"
+        },
+        "database_description/ShoppingCartItem.csv": {
+          "size": 577,
+          "sha256": "586027ddc1abe27e5618e470e847dc44132a1d8e0b046b423695681a3ae50574"
+        },
+        "database_description/SpecialOffer.csv": {
+          "size": 894,
+          "sha256": "1bb0789c36536e2fdc4f7f167293f0bc6da175e11ae5e24c856d5a6b51507fe1"
+        },
+        "database_description/SpecialOfferProduct.csv": {
+          "size": 441,
+          "sha256": "c5d4a87a6d55ea7677f932d0fb801485abc1c5f1afcae7f1b23857ec220be79e"
+        },
+        "database_description/StateProvince.csv": {
+          "size": 936,
+          "sha256": "9f12520ef4d3ce27588126b1f2142deb0e1ec455d5e6b1d15b1899bc965a1146"
+        },
+        "database_description/Store.csv": {
+          "size": 637,
+          "sha256": "28d368bc545cb6f1b4641ebf91cb854b2328f0334b0d08d0ac74e9e9a348669f"
+        },
+        "database_description/TransactionHistory.csv": {
+          "size": 891,
+          "sha256": "b615a02c56eaa358a6d5453a86619b0684eb5724f4b05695e9177b14d626b494"
+        },
+        "database_description/TransactionHistoryArchive.csv": {
+          "size": 892,
+          "sha256": "274a848b21353ea5a90f77ab63243326b366f0cd70e17b29a82ccb6e1a728493"
+        },
+        "database_description/UnitMeasure.csv": {
+          "size": 312,
+          "sha256": "64c066650f9218fa28ffbaa1392551541c0f22ca2adf8b4610322d5f10e6b23b"
+        },
+        "database_description/Vendor.csv": {
+          "size": 1059,
+          "sha256": "11f430eba896a9305091895f1acf454cbfd5a449eb5b202b4046d408d07d015c"
+        },
+        "database_description/WorkOrder.csv": {
+          "size": 806,
+          "sha256": "623843e179e9fa82672a18dbf563eebcd7d5536ca566103aad31ae06e6f51a36"
+        },
+        "database_description/WorkOrderRouting.csv": {
+          "size": 973,
+          "sha256": "15a4f707401539e837667fb4c04a24158886e1c8af43e9d632470c1656419643"
+        },
+        "schema.sql": {
+          "size": 37035,
+          "sha256": "5849021ae2f1bcd042aa829bc92d155b2a5c7f9780419283215d6054b765fd4a"
+        },
+        "works_cycles.sqlite": {
+          "size": 114724864,
+          "sha256": "5a5968b86a2de3cf521294eca7cdc54887830b765e8ca7ab0b103d0f1d7daf1b"
+        }
+      }
+    },
+    "world": {
+      "sqlite": "databases/world/world.sqlite",
+      "sqlite_sha256": "813faade795b875f6d46cf81d9651e2400524b414a407aa9d473aa9a8c142861",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/City.csv": {
+          "size": 415,
+          "sha256": "fb0459b0f8815d00f2f36561a3438ae6bc2364207f9a9cb1b9ed46e6a433f18d"
+        },
+        "database_description/Country.csv": {
+          "size": 1497,
+          "sha256": "60d6ef8208d351a8a2113337c251e0e6bbb12e0a23ec24b2e536a44bf466a5f7"
+        },
+        "database_description/CountryLanguage.csv": {
+          "size": 321,
+          "sha256": "5b0a9e06d9d05b1ff1b136b57b849ee870aa8daade489d3da626772319f8fdf5"
+        },
+        "schema.sql": {
+          "size": 1247,
+          "sha256": "fa65c0382f2df66844f4a6ad44e685da086a6e39d7f6a6ad3d8b7f45b9703c80"
+        },
+        "world.sqlite": {
+          "size": 253952,
+          "sha256": "813faade795b875f6d46cf81d9651e2400524b414a407aa9d473aa9a8c142861"
+        }
+      }
+    },
+    "world_development_indicators": {
+      "sqlite": "databases/world_development_indicators/world_development_indicators.sqlite",
+      "sqlite_sha256": "363cacb7b42219c8bad1b4b7a092107f3b2466852bc47d1aab34d34cae040c0c",
+      "zip_crc_check": "ok",
+      "sqlite_schema_read": "ok",
+      "files": {
+        "database_description/Country.csv": {
+          "size": 3488,
+          "sha256": "6ece7ca5c3515e079f1de95482646c4f439f900f3cf2118e8cf73fc9a3ab4581"
+        },
+        "database_description/CountryNotes.csv": {
+          "size": 232,
+          "sha256": "1b49e6cbe9156f3d0fde11db0e02e827815c248bfa2f00fcb7be750e506dd538"
+        },
+        "database_description/FootNotes.csv": {
+          "size": 273,
+          "sha256": "9801f057f5417f6ee523b1362879e0b15648a3def339f90457040f8a5da449d7"
+        },
+        "database_description/Indicators.csv": {
+          "size": 344,
+          "sha256": "56a42f4bad2a51f04ddeae9788528ef0f56183e40bb8095bb4afe32f426bb912"
+        },
+        "database_description/Series.csv": {
+          "size": 1455,
+          "sha256": "b4280da0c295ca14acd4d8560b261d421ef496ab8b9db029048384d5036c480e"
+        },
+        "database_description/SeriesNotes.csv": {
+          "size": 197,
+          "sha256": "6663cd51f46125a820c1b3ea66f91d73645d93933e1091d392d349b9d217c266"
+        },
+        "schema.sql": {
+          "size": 3755,
+          "sha256": "88a3ed00c219793d80ad39ad417d45935333471b9279c24e92f9e6594a276b4e"
+        },
+        "world_development_indicators.sqlite": {
+          "size": 2451682304,
+          "sha256": "363cacb7b42219c8bad1b4b7a092107f3b2466852bc47d1aab34d34cae040c0c"
+        }
+      }
+    }
+  }
+}

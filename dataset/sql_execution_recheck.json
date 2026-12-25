@@ -1,0 +1,39 @@
+{
+  "policy": "对首轮 30 秒超时的题目单独复跑，时限放宽到 180 秒，SQL 和数据库均不修改",
+  "results": [
+    {
+      "question_id": 3254,
+      "db_id": "sales_in_weather",
+      "split": "train",
+      "initial_result": "30 秒超时",
+      "extended_timeout_seconds": 180,
+      "extended_result": "interrupted",
+      "conclusion": "仍未在 180 秒内执行完，属于慢查询，不是语法错误"
+    },
+    {
+      "question_id": 3542,
+      "db_id": "food_inspection",
+      "split": "train",
+      "initial_result": "30 秒超时",
+      "extended_timeout_seconds": 180,
+      "extended_result": "执行成功",
+      "returned_rows": 1,
+      "elapsed_seconds": 40.03,
+      "conclusion": "SQL 可执行，首轮超时由 30 秒时限造成"
+    },
+    {
+      "question_id": 6442,
+      "db_id": "retails",
+      "split": "train",
+      "initial_result": "30 秒超时",
+      "extended_timeout_seconds": 180,
+      "extended_result": "interrupted",
+      "conclusion": "仍未在 180 秒内执行完，属于慢查询，不是语法错误"
+    }
+  ],
+  "summary": {
+    "initial_timeout_count": 3,
+    "passed_extended_recheck": 1,
+    "still_timed_out": 2
+  }
+}

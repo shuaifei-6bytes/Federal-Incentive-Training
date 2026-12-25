@@ -1,0 +1,1483 @@
+{
+  "ok": false,
+  "source_rows": 6601,
+  "training_rows": 5000,
+  "reserve_rows": 1601,
+  "unique_question_ids": 6601,
+  "client_count": 10,
+  "database_count": 69,
+  "duplicate_candidate_rows": 148,
+  "duplicate_groups_in_all_data": [
+    {
+      "kind": "question",
+      "question_ids": [
+        3846,
+        5524
+      ]
+    },
+    {
+      "kind": "question",
+      "question_ids": [
+        4472,
+        4488
+      ]
+    },
+    {
+      "kind": "question",
+      "question_ids": [
+        4953,
+        5706
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        283,
+        293
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        359,
+        402
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        368,
+        395
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        450,
+        3971
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        451,
+        3968
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        498,
+        543
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        738,
+        803
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        1308,
+        1317,
+        1373
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        1460,
+        1470
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        1640,
+        1652,
+        1665
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        1714,
+        1755
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        1744,
+        1790
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        1765,
+        4470
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        1899,
+        4540
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        1932,
+        1981
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        1951,
+        1997,
+        2019
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        1959,
+        2020
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        2022,
+        4575
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        2036,
+        4573
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        2146,
+        2200
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        2162,
+        2184
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        2300,
+        6325
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        2347,
+        2395
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        2358,
+        2388
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        2363,
+        2384,
+        2473
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        2366,
+        2376
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        2392,
+        2445
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        2496,
+        2548,
+        2550
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        2565,
+        4790
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        2609,
+        6416
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        2958,
+        5688
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        2964,
+        4911
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        3163,
+        3172
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        3166,
+        3192
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        3175,
+        3204
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        3176,
+        5007
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        3183,
+        5727
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        3207,
+        5725
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        3231,
+        5735
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        3388,
+        5038
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        3522,
+        3524
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        3566,
+        3578,
+        5160
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        3634,
+        3715
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        3646,
+        3662
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        3708,
+        5782
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        3717,
+        3759
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        3924,
+        3928
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        4063,
+        5316
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        4078,
+        4079
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        4353,
+        4368
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        4445,
+        4467,
+        4472,
+        4488
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        4454,
+        4458
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        4465,
+        6219
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        4516,
+        5527
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        4533,
+        5538
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        4571,
+        5550
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        4644,
+        4651
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        4684,
+        4688,
+        6343,
+        6351
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        4784,
+        4788
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        4796,
+        6459
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        4798,
+        6425
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        4953,
+        5706
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        5004,
+        5723
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        5192,
+        5200
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        5222,
+        5224
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        5354,
+        6008
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        5780,
+        5783
+      ]
+    },
+    {
+      "kind": "SQL",
+      "question_ids": [
+        6330,
+        6360
+      ]
+    }
+  ],
+  "clients": [
+    {
+      "count": 500,
+      "database_coverage": 68,
+      "database_counts": {
+        "address": 10,
+        "airline": 5,
+        "app_store": 3,
+        "authors": 8,
+        "beer_factory": 7,
+        "bike_share_1": 4,
+        "book_publishing_company": 5,
+        "books": 14,
+        "car_retails": 7,
+        "cars": 6,
+        "chicago_crime": 10,
+        "citeseer": 1,
+        "codebase_comments": 6,
+        "coinmarketcap": 3,
+        "college_completion": 3,
+        "computer_student": 4,
+        "cookbook": 4,
+        "cs_semester": 6,
+        "disney": 7,
+        "donor": 6,
+        "european_football_1": 4,
+        "food_inspection": 4,
+        "food_inspection_2": 9,
+        "genes": 1,
+        "hockey": 11,
+        "human_resources": 4,
+        "ice_hockey_draft": 5,
+        "image_and_language": 7,
+        "language_corpus": 7,
+        "law_episode": 7,
+        "legislator": 10,
+        "mental_health_survey": 3,
+        "menu": 5,
+        "mondial_geo": 16,
+        "movie": 3,
+        "movie_3": 17,
+        "movie_platform": 7,
+        "movielens": 6,
+        "movies_4": 10,
+        "music_platform_2": 3,
+        "music_tracker": 3,
+        "olympics": 12,
+        "professional_basketball": 8,
+        "public_review_platform": 20,
+        "regional_sales": 8,
+        "restaurant": 5,
+        "retail_complains": 9,
+        "retail_world": 3,
+        "retails": 12,
+        "sales": 6,
+        "sales_in_weather": 4,
+        "shakespeare": 6,
+        "shipping": 6,
+        "shooting": 1,
+        "simpson_episodes": 13,
+        "soccer_2016": 14,
+        "social_media": 5,
+        "software_company": 4,
+        "student_loan": 12,
+        "superstore": 6,
+        "synthea": 11,
+        "talkingdata": 9,
+        "trains": 2,
+        "university": 9,
+        "video_games": 12,
+        "works_cycles": 29,
+        "world": 5,
+        "world_development_indicators": 8
+      },
+      "sql_chars_mean": 168.43,
+      "sql_chars_median": 161,
+      "sql_chars_p90": 261,
+      "question_chars_mean": 78.716,
+      "client_id": "client_01",
+      "database_distribution_tv_distance": 0.0224
+    },
+    {
+      "count": 500,
+      "database_coverage": 68,
+      "database_counts": {
+        "address": 10,
+        "airline": 5,
+        "app_store": 3,
+        "authors": 8,
+        "beer_factory": 8,
+        "bike_share_1": 3,
+        "book_publishing_company": 5,
+        "books": 14,
+        "car_retails": 8,
+        "cars": 5,
+        "chicago_crime": 10,
+        "citeseer": 1,
+        "codebase_comments": 6,
+        "coinmarketcap": 3,
+        "college_completion": 3,
+        "computer_student": 4,
+        "cookbook": 4,
+        "cs_semester": 7,
+        "disney": 6,
+        "donor": 6,
+        "european_football_1": 4,
+        "food_inspection": 5,
+        "food_inspection_2": 8,
+        "genes": 1,
+        "hockey": 11,
+        "human_resources": 4,
+        "ice_hockey_draft": 5,
+        "image_and_language": 7,
+        "language_corpus": 7,
+        "law_episode": 7,
+        "legislator": 10,
+        "mental_health_survey": 3,
+        "menu": 5,
+        "mondial_geo": 16,
+        "movie": 3,
+        "movie_3": 17,
+        "movie_platform": 7,
+        "movielens": 6,
+        "movies_4": 11,
+        "music_platform_2": 3,
+        "music_tracker": 2,
+        "olympics": 12,
+        "professional_basketball": 8,
+        "public_review_platform": 20,
+        "regional_sales": 8,
+        "restaurant": 5,
+        "retail_complains": 9,
+        "retail_world": 3,
+        "retails": 12,
+        "sales": 6,
+        "sales_in_weather": 4,
+        "shakespeare": 6,
+        "shipping": 6,
+        "shooting": 1,
+        "simpson_episodes": 13,
+        "soccer_2016": 14,
+        "social_media": 5,
+        "software_company": 4,
+        "student_loan": 12,
+        "superstore": 6,
+        "synthea": 11,
+        "talkingdata": 9,
+        "trains": 2,
+        "university": 9,
+        "video_games": 12,
+        "works_cycles": 29,
+        "world": 5,
+        "world_development_indicators": 8
+      },
+      "sql_chars_mean": 166.392,
+      "sql_chars_median": 160,
+      "sql_chars_p90": 253,
+      "question_chars_mean": 77.934,
+      "client_id": "client_02",
+      "database_distribution_tv_distance": 0.0202
+    },
+    {
+      "count": 500,
+      "database_coverage": 68,
+      "database_counts": {
+        "address": 9,
+        "airline": 5,
+        "app_store": 3,
+        "authors": 8,
+        "beer_factory": 8,
+        "bike_share_1": 4,
+        "book_publishing_company": 5,
+        "books": 13,
+        "car_retails": 8,
+        "cars": 5,
+        "chicago_crime": 10,
+        "citeseer": 1,
+        "codebase_comments": 6,
+        "coinmarketcap": 3,
+        "college_completion": 3,
+        "computer_student": 4,
+        "cookbook": 4,
+        "cs_semester": 7,
+        "disney": 6,
+        "donor": 7,
+        "european_football_1": 3,
+        "food_inspection": 5,
+        "food_inspection_2": 8,
+        "genes": 1,
+        "hockey": 12,
+        "human_resources": 3,
+        "ice_hockey_draft": 6,
+        "image_and_language": 7,
+        "language_corpus": 7,
+        "law_episode": 7,
+        "legislator": 9,
+        "mental_health_survey": 3,
+        "menu": 5,
+        "mondial_geo": 16,
+        "movie": 3,
+        "movie_3": 17,
+        "movie_platform": 8,
+        "movielens": 5,
+        "movies_4": 11,
+        "music_platform_2": 3,
+        "music_tracker": 2,
+        "olympics": 12,
+        "professional_basketball": 9,
+        "public_review_platform": 19,
+        "regional_sales": 8,
+        "restaurant": 5,
+        "retail_complains": 10,
+        "retail_world": 2,
+        "retails": 12,
+        "sales": 6,
+        "sales_in_weather": 5,
+        "shakespeare": 5,
+        "shipping": 6,
+        "shooting": 2,
+        "simpson_episodes": 12,
+        "soccer_2016": 14,
+        "social_media": 5,
+        "software_company": 4,
+        "student_loan": 13,
+        "superstore": 6,
+        "synthea": 10,
+        "talkingdata": 9,
+        "trains": 3,
+        "university": 9,
+        "video_games": 11,
+        "works_cycles": 29,
+        "world": 6,
+        "world_development_indicators": 8
+      },
+      "sql_chars_mean": 167.336,
+      "sql_chars_median": 160,
+      "sql_chars_p90": 257,
+      "question_chars_mean": 76.59,
+      "client_id": "client_03",
+      "database_distribution_tv_distance": 0.0224
+    },
+    {
+      "count": 500,
+      "database_coverage": 68,
+      "database_counts": {
+        "address": 9,
+        "airline": 5,
+        "app_store": 3,
+        "authors": 8,
+        "beer_factory": 8,
+        "bike_share_1": 4,
+        "book_publishing_company": 4,
+        "books": 14,
+        "car_retails": 8,
+        "cars": 5,
+        "chicago_crime": 10,
+        "citeseer": 1,
+        "codebase_comments": 6,
+        "coinmarketcap": 3,
+        "college_completion": 3,
+        "computer_student": 4,
+        "cookbook": 4,
+        "cs_semester": 7,
+        "disney": 6,
+        "donor": 7,
+        "european_football_1": 3,
+        "food_inspection": 5,
+        "food_inspection_2": 8,
+        "genes": 1,
+        "hockey": 12,
+        "human_resources": 3,
+        "ice_hockey_draft": 5,
+        "image_and_language": 8,
+        "language_corpus": 6,
+        "law_episode": 7,
+        "legislator": 10,
+        "mental_health_survey": 3,
+        "menu": 5,
+        "mondial_geo": 16,
+        "movie": 3,
+        "movie_3": 17,
+        "movie_platform": 8,
+        "movielens": 5,
+        "movies_4": 11,
+        "music_platform_2": 3,
+        "music_tracker": 2,
+        "olympics": 12,
+        "professional_basketball": 9,
+        "public_review_platform": 19,
+        "regional_sales": 8,
+        "restaurant": 5,
+        "retail_complains": 9,
+        "retail_world": 3,
+        "retails": 12,
+        "sales": 6,
+        "sales_in_weather": 4,
+        "shakespeare": 6,
+        "shipping": 6,
+        "shooting": 2,
+        "simpson_episodes": 12,
+        "soccer_2016": 14,
+        "social_media": 5,
+        "software_company": 4,
+        "student_loan": 12,
+        "superstore": 7,
+        "synthea": 10,
+        "talkingdata": 9,
+        "trains": 3,
+        "university": 9,
+        "video_games": 11,
+        "works_cycles": 29,
+        "world": 6,
+        "world_development_indicators": 8
+      },
+      "sql_chars_mean": 167.02,
+      "sql_chars_median": 159,
+      "sql_chars_p90": 260,
+      "question_chars_mean": 77.158,
+      "client_id": "client_04",
+      "database_distribution_tv_distance": 0.0206
+    },
+    {
+      "count": 500,
+      "database_coverage": 67,
+      "database_counts": {
+        "address": 10,
+        "airline": 5,
+        "app_store": 3,
+        "authors": 7,
+        "beer_factory": 8,
+        "bike_share_1": 4,
+        "book_publishing_company": 5,
+        "books": 14,
+        "car_retails": 7,
+        "cars": 6,
+        "chicago_crime": 10,
+        "citeseer": 1,
+        "codebase_comments": 6,
+        "coinmarketcap": 2,
+        "college_completion": 4,
+        "computer_student": 4,
+        "cookbook": 4,
+        "cs_semester": 6,
+        "disney": 7,
+        "donor": 6,
+        "european_football_1": 3,
+        "food_inspection": 5,
+        "food_inspection_2": 9,
+        "hockey": 12,
+        "human_resources": 4,
+        "ice_hockey_draft": 5,
+        "image_and_language": 7,
+        "language_corpus": 7,
+        "law_episode": 7,
+        "legislator": 10,
+        "mental_health_survey": 3,
+        "menu": 5,
+        "mondial_geo": 16,
+        "movie": 3,
+        "movie_3": 17,
+        "movie_platform": 7,
+        "movielens": 6,
+        "movies_4": 10,
+        "music_platform_2": 3,
+        "music_tracker": 3,
+        "olympics": 12,
+        "professional_basketball": 8,
+        "public_review_platform": 20,
+        "regional_sales": 8,
+        "restaurant": 5,
+        "retail_complains": 9,
+        "retail_world": 3,
+        "retails": 12,
+        "sales": 5,
+        "sales_in_weather": 5,
+        "shakespeare": 6,
+        "shipping": 6,
+        "shooting": 1,
+        "simpson_episodes": 13,
+        "soccer_2016": 14,
+        "social_media": 5,
+        "software_company": 4,
+        "student_loan": 12,
+        "superstore": 6,
+        "synthea": 11,
+        "talkingdata": 9,
+        "trains": 2,
+        "university": 9,
+        "video_games": 12,
+        "works_cycles": 29,
+        "world": 5,
+        "world_development_indicators": 8
+      },
+      "sql_chars_mean": 169.446,
+      "sql_chars_median": 161,
+      "sql_chars_p90": 260,
+      "question_chars_mean": 76.012,
+      "client_id": "client_05",
+      "database_distribution_tv_distance": 0.0222
+    },
+    {
+      "count": 500,
+      "database_coverage": 69,
+      "database_counts": {
+        "address": 10,
+        "airline": 5,
+        "app_store": 2,
+        "authors": 8,
+        "beer_factory": 8,
+        "bike_share_1": 4,
+        "book_publishing_company": 5,
+        "books": 14,
+        "car_retails": 7,
+        "cars": 6,
+        "chicago_crime": 9,
+        "citeseer": 1,
+        "codebase_comments": 6,
+        "coinmarketcap": 3,
+        "college_completion": 4,
+        "computer_student": 4,
+        "cookbook": 3,
+        "craftbeer": 1,
+        "cs_semester": 6,
+        "disney": 6,
+        "donor": 7,
+        "european_football_1": 3,
+        "food_inspection": 5,
+        "food_inspection_2": 8,
+        "genes": 1,
+        "hockey": 12,
+        "human_resources": 4,
+        "ice_hockey_draft": 5,
+        "image_and_language": 7,
+        "language_corpus": 7,
+        "law_episode": 7,
+        "legislator": 9,
+        "mental_health_survey": 3,
+        "menu": 6,
+        "mondial_geo": 16,
+        "movie": 2,
+        "movie_3": 17,
+        "movie_platform": 8,
+        "movielens": 5,
+        "movies_4": 11,
+        "music_platform_2": 3,
+        "music_tracker": 2,
+        "olympics": 12,
+        "professional_basketball": 9,
+        "public_review_platform": 19,
+        "regional_sales": 8,
+        "restaurant": 6,
+        "retail_complains": 9,
+        "retail_world": 3,
+        "retails": 11,
+        "sales": 6,
+        "sales_in_weather": 5,
+        "shakespeare": 6,
+        "shipping": 6,
+        "shooting": 1,
+        "simpson_episodes": 12,
+        "soccer_2016": 15,
+        "social_media": 4,
+        "software_company": 4,
+        "student_loan": 13,
+        "superstore": 6,
+        "synthea": 11,
+        "talkingdata": 9,
+        "trains": 2,
+        "university": 9,
+        "video_games": 11,
+        "works_cycles": 29,
+        "world": 6,
+        "world_development_indicators": 8
+      },
+      "sql_chars_mean": 165.144,
+      "sql_chars_median": 158,
+      "sql_chars_p90": 257,
+      "question_chars_mean": 79.688,
+      "client_id": "client_06",
+      "database_distribution_tv_distance": 0.0206
+    },
+    {
+      "count": 500,
+      "database_coverage": 69,
+      "database_counts": {
+        "address": 10,
+        "airline": 5,
+        "app_store": 2,
+        "authors": 8,
+        "beer_factory": 8,
+        "bike_share_1": 4,
+        "book_publishing_company": 5,
+        "books": 14,
+        "car_retails": 7,
+        "cars": 6,
+        "chicago_crime": 9,
+        "citeseer": 1,
+        "codebase_comments": 6,
+        "coinmarketcap": 3,
+        "college_completion": 4,
+        "computer_student": 4,
+        "cookbook": 3,
+        "craftbeer": 1,
+        "cs_semester": 6,
+        "disney": 6,
+        "donor": 7,
+        "european_football_1": 3,
+        "food_inspection": 5,
+        "food_inspection_2": 8,
+        "genes": 1,
+        "hockey": 12,
+        "human_resources": 4,
+        "ice_hockey_draft": 5,
+        "image_and_language": 7,
+        "language_corpus": 7,
+        "law_episode": 7,
+        "legislator": 10,
+        "mental_health_survey": 2,
+        "menu": 6,
+        "mondial_geo": 16,
+        "movie": 2,
+        "movie_3": 17,
+        "movie_platform": 8,
+        "movielens": 5,
+        "movies_4": 11,
+        "music_platform_2": 3,
+        "music_tracker": 3,
+        "olympics": 11,
+        "professional_basketball": 9,
+        "public_review_platform": 19,
+        "regional_sales": 9,
+        "restaurant": 5,
+        "retail_complains": 9,
+        "retail_world": 3,
+        "retails": 11,
+        "sales": 6,
+        "sales_in_weather": 5,
+        "shakespeare": 6,
+        "shipping": 6,
+        "shooting": 1,
+        "simpson_episodes": 12,
+        "soccer_2016": 15,
+        "social_media": 4,
+        "software_company": 5,
+        "student_loan": 12,
+        "superstore": 6,
+        "synthea": 11,
+        "talkingdata": 9,
+        "trains": 2,
+        "university": 9,
+        "video_games": 12,
+        "works_cycles": 29,
+        "world": 5,
+        "world_development_indicators": 8
+      },
+      "sql_chars_mean": 167.296,
+      "sql_chars_median": 162,
+      "sql_chars_p90": 258,
+      "question_chars_mean": 78.052,
+      "client_id": "client_07",
+      "database_distribution_tv_distance": 0.0218
+    },
+    {
+      "count": 500,
+      "database_coverage": 68,
+      "database_counts": {
+        "address": 9,
+        "airline": 5,
+        "app_store": 3,
+        "authors": 8,
+        "beer_factory": 8,
+        "bike_share_1": 4,
+        "book_publishing_company": 4,
+        "books": 14,
+        "car_retails": 8,
+        "cars": 5,
+        "chicago_crime": 10,
+        "citeseer": 1,
+        "codebase_comments": 6,
+        "coinmarketcap": 3,
+        "college_completion": 3,
+        "computer_student": 4,
+        "cookbook": 4,
+        "cs_semester": 7,
+        "disney": 6,
+        "donor": 7,
+        "european_football_1": 3,
+        "food_inspection": 5,
+        "food_inspection_2": 8,
+        "genes": 1,
+        "hockey": 12,
+        "human_resources": 3,
+        "ice_hockey_draft": 5,
+        "image_and_language": 8,
+        "language_corpus": 6,
+        "law_episode": 7,
+        "legislator": 10,
+        "mental_health_survey": 3,
+        "menu": 5,
+        "mondial_geo": 16,
+        "movie": 3,
+        "movie_3": 17,
+        "movie_platform": 8,
+        "movielens": 5,
+        "movies_4": 11,
+        "music_platform_2": 3,
+        "music_tracker": 2,
+        "olympics": 12,
+        "professional_basketball": 8,
+        "public_review_platform": 20,
+        "regional_sales": 8,
+        "restaurant": 5,
+        "retail_complains": 9,
+        "retail_world": 3,
+        "retails": 12,
+        "sales": 6,
+        "sales_in_weather": 4,
+        "shakespeare": 6,
+        "shipping": 6,
+        "shooting": 1,
+        "simpson_episodes": 13,
+        "soccer_2016": 14,
+        "social_media": 5,
+        "software_company": 4,
+        "student_loan": 12,
+        "superstore": 7,
+        "synthea": 10,
+        "talkingdata": 9,
+        "trains": 2,
+        "university": 10,
+        "video_games": 11,
+        "works_cycles": 29,
+        "world": 6,
+        "world_development_indicators": 8
+      },
+      "sql_chars_mean": 165.304,
+      "sql_chars_median": 160,
+      "sql_chars_p90": 247,
+      "question_chars_mean": 77.252,
+      "client_id": "client_08",
+      "database_distribution_tv_distance": 0.021
+    },
+    {
+      "count": 500,
+      "database_coverage": 69,
+      "database_counts": {
+        "address": 9,
+        "airline": 5,
+        "app_store": 3,
+        "authors": 8,
+        "beer_factory": 8,
+        "bike_share_1": 4,
+        "book_publishing_company": 5,
+        "books": 14,
+        "car_retails": 7,
+        "cars": 5,
+        "chicago_crime": 10,
+        "citeseer": 1,
+        "codebase_comments": 6,
+        "coinmarketcap": 3,
+        "college_completion": 3,
+        "computer_student": 4,
+        "cookbook": 4,
+        "craftbeer": 1,
+        "cs_semester": 6,
+        "disney": 6,
+        "donor": 7,
+        "european_football_1": 3,
+        "food_inspection": 5,
+        "food_inspection_2": 8,
+        "genes": 1,
+        "hockey": 12,
+        "human_resources": 3,
+        "ice_hockey_draft": 6,
+        "image_and_language": 7,
+        "language_corpus": 7,
+        "law_episode": 7,
+        "legislator": 9,
+        "mental_health_survey": 3,
+        "menu": 5,
+        "mondial_geo": 16,
+        "movie": 3,
+        "movie_3": 17,
+        "movie_platform": 8,
+        "movielens": 5,
+        "movies_4": 11,
+        "music_platform_2": 3,
+        "music_tracker": 2,
+        "olympics": 12,
+        "professional_basketball": 9,
+        "public_review_platform": 19,
+        "regional_sales": 8,
+        "restaurant": 6,
+        "retail_complains": 9,
+        "retail_world": 3,
+        "retails": 11,
+        "sales": 6,
+        "sales_in_weather": 5,
+        "shakespeare": 5,
+        "shipping": 7,
+        "shooting": 1,
+        "simpson_episodes": 12,
+        "soccer_2016": 15,
+        "social_media": 4,
+        "software_company": 4,
+        "student_loan": 13,
+        "superstore": 6,
+        "synthea": 11,
+        "talkingdata": 8,
+        "trains": 3,
+        "university": 9,
+        "video_games": 11,
+        "works_cycles": 29,
+        "world": 6,
+        "world_development_indicators": 8
+      },
+      "sql_chars_mean": 166.32,
+      "sql_chars_median": 160,
+      "sql_chars_p90": 252,
+      "question_chars_mean": 78.13,
+      "client_id": "client_09",
+      "database_distribution_tv_distance": 0.0218
+    },
+    {
+      "count": 500,
+      "database_coverage": 68,
+      "database_counts": {
+        "address": 10,
+        "airline": 5,
+        "app_store": 2,
+        "authors": 8,
+        "beer_factory": 8,
+        "bike_share_1": 4,
+        "book_publishing_company": 5,
+        "books": 14,
+        "car_retails": 7,
+        "cars": 6,
+        "chicago_crime": 9,
+        "citeseer": 2,
+        "codebase_comments": 6,
+        "coinmarketcap": 2,
+        "college_completion": 4,
+        "computer_student": 4,
+        "cookbook": 3,
+        "craftbeer": 1,
+        "cs_semester": 6,
+        "disney": 6,
+        "donor": 7,
+        "european_football_1": 3,
+        "food_inspection": 5,
+        "food_inspection_2": 9,
+        "hockey": 12,
+        "human_resources": 4,
+        "ice_hockey_draft": 5,
+        "image_and_language": 7,
+        "language_corpus": 7,
+        "law_episode": 7,
+        "legislator": 10,
+        "mental_health_survey": 2,
+        "menu": 6,
+        "mondial_geo": 16,
+        "movie": 3,
+        "movie_3": 16,
+        "movie_platform": 8,
+        "movielens": 5,
+        "movies_4": 11,
+        "music_platform_2": 3,
+        "music_tracker": 3,
+        "olympics": 11,
+        "professional_basketball": 9,
+        "public_review_platform": 19,
+        "regional_sales": 9,
+        "restaurant": 5,
+        "retail_complains": 9,
+        "retail_world": 3,
+        "retails": 12,
+        "sales": 5,
+        "sales_in_weather": 5,
+        "shakespeare": 6,
+        "shipping": 6,
+        "shooting": 1,
+        "simpson_episodes": 12,
+        "soccer_2016": 15,
+        "social_media": 4,
+        "software_company": 5,
+        "student_loan": 12,
+        "superstore": 6,
+        "synthea": 11,
+        "talkingdata": 9,
+        "trains": 2,
+        "university": 9,
+        "video_games": 12,
+        "works_cycles": 29,
+        "world": 5,
+        "world_development_indicators": 8
+      },
+      "sql_chars_mean": 165.7,
+      "sql_chars_median": 159,
+      "sql_chars_p90": 248,
+      "question_chars_mean": 78.296,
+      "client_id": "client_10",
+      "database_distribution_tv_distance": 0.0246
+    }
+  ],
+  "reserve": {
+    "count": 1601,
+    "database_coverage": 69,
+    "database_counts": {
+      "address": 30,
+      "airline": 16,
+      "app_store": 9,
+      "authors": 25,
+      "beer_factory": 25,
+      "bike_share_1": 12,
+      "book_publishing_company": 15,
+      "books": 45,
+      "car_retails": 24,
+      "cars": 18,
+      "chicago_crime": 31,
+      "citeseer": 3,
+      "codebase_comments": 19,
+      "coinmarketcap": 9,
+      "college_completion": 11,
+      "computer_student": 13,
+      "cookbook": 12,
+      "craftbeer": 1,
+      "cs_semester": 20,
+      "disney": 20,
+      "donor": 21,
+      "european_football_1": 10,
+      "food_inspection": 16,
+      "food_inspection_2": 26,
+      "genes": 3,
+      "hockey": 38,
+      "human_resources": 11,
+      "ice_hockey_draft": 17,
+      "image_and_language": 23,
+      "language_corpus": 22,
+      "law_episode": 22,
+      "legislator": 31,
+      "mental_health_survey": 9,
+      "menu": 17,
+      "mondial_geo": 51,
+      "movie": 9,
+      "movie_3": 54,
+      "movie_platform": 25,
+      "movielens": 17,
+      "movies_4": 35,
+      "music_platform_2": 10,
+      "music_tracker": 7,
+      "olympics": 38,
+      "professional_basketball": 27,
+      "public_review_platform": 62,
+      "regional_sales": 26,
+      "restaurant": 17,
+      "retail_complains": 29,
+      "retail_world": 9,
+      "retails": 38,
+      "sales": 19,
+      "sales_in_weather": 15,
+      "shakespeare": 19,
+      "shipping": 20,
+      "shooting": 4,
+      "simpson_episodes": 40,
+      "soccer_2016": 46,
+      "social_media": 15,
+      "software_company": 14,
+      "student_loan": 39,
+      "superstore": 20,
+      "synthea": 34,
+      "talkingdata": 29,
+      "trains": 7,
+      "university": 29,
+      "video_games": 37,
+      "works_cycles": 93,
+      "world": 18,
+      "world_development_indicators": 25
+    },
+    "sql_chars_mean": 157.239,
+    "sql_chars_median": 153,
+    "sql_chars_p90": 244,
+    "question_chars_mean": 75.207
+  },
+  "sqlite_schema_read": {
+    "address": "ok",
+    "airline": "ok",
+    "app_store": "ok",
+    "authors": "ok",
+    "beer_factory": "ok",
+    "bike_share_1": "ok",
+    "book_publishing_company": "ok",
+    "books": "ok",
+    "car_retails": "ok",
+    "cars": "ok",
+    "chicago_crime": "ok",
+    "citeseer": "ok",
+    "codebase_comments": "ok",
+    "coinmarketcap": "ok",
+    "college_completion": "ok",
+    "computer_student": "ok",
+    "cookbook": "ok",
+    "craftbeer": "ok",
+    "cs_semester": "ok",
+    "disney": "ok",
+    "donor": "ok",
+    "european_football_1": "ok",
+    "food_inspection": "ok",
+    "food_inspection_2": "ok",
+    "genes": "ok",
+    "hockey": "ok",
+    "human_resources": "ok",
+    "ice_hockey_draft": "ok",
+    "image_and_language": "ok",
+    "language_corpus": "ok",
+    "law_episode": "ok",
+    "legislator": "ok",
+    "mental_health_survey": "ok",
+    "menu": "ok",
+    "mondial_geo": "ok",
+    "movie": "ok",
+    "movie_3": "ok",
+    "movie_platform": "ok",
+    "movielens": "ok",
+    "movies_4": "ok",
+    "music_platform_2": "ok",
+    "music_tracker": "ok",
+    "olympics": "ok",
+    "professional_basketball": "ok",
+    "public_review_platform": "ok",
+    "regional_sales": "ok",
+    "restaurant": "ok",
+    "retail_complains": "ok",
+    "retail_world": "ok",
+    "retails": "ok",
+    "sales": "ok",
+    "sales_in_weather": "ok",
+    "shakespeare": "ok",
+    "shipping": "ok",
+    "shooting": "ok",
+    "simpson_episodes": "ok",
+    "soccer_2016": "ok",
+    "social_media": "ok",
+    "software_company": "ok",
+    "student_loan": "ok",
+    "superstore": "ok",
+    "synthea": "ok",
+    "talkingdata": "ok",
+    "trains": "ok",
+    "university": "ok",
+    "video_games": "ok",
+    "works_cycles": "ok",
+    "world": "ok",
+    "world_development_indicators": "ok"
+  },
+  "sql_execution": {
+    "checked": 6601,
+    "succeeded": 6598,
+    "failed": 3,
+    "workers": 6,
+    "sqlite_root": "local validation copy (path omitted)",
+    "database_hash_recheck": false,
+    "environment": "SQLite mode=ro immutable=1 query_only=ON read-only authorizer per-query 30s timeout"
+  },
+  "errors": []
+}

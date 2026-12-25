@@ -1,0 +1,21 @@
+# 旧 Excel 实验复现专用，数据从历史归档临时读取。SQL 预评估使用 scripts/SQL能力评估.py。
+# 买方初始化评估。20 题按文件顺序每 5 题反思一次，共 4 次，最多 6 次反思调用。
+clients: configs/clients/client_config.yaml
+answers: dataset/buyer/reflection/train.jsonl
+time_limit: null          # 单个客户端的总秒数，实验尚未设定统一时限
+request_timeout: 120      # 每次模型请求的超时秒数
+question_time_limit: 180  # 每题总时限，含重试和公式重算
+calc_timeout: 60          # 每题工作簿重算的超时秒数
+work_max_tokens: 4096
+reflect_max_tokens: 16384  # 单次反思请求的输出空间。每轮 Skill 正文仍限 2000 token。
+preview_chars: 32000      # 单题工作表样本的总字符预算，各表均分
+max_workers: 10
+
+# 服务器固定评测每份 Skill。沿用上面的作答参数，不运行反思。
+server_assessment:
+  server: configs/server/server_config.yaml
+  inputs: dataset/buyer/validation/inputs.jsonl
+  answers: dataset/buyer/validation/validation.jsonl
+  work_prompt: prompts/client/assessment/work.md
+  max_workers: 3
+  max_retries: 1       # 每次运行中每题的额外重试次数

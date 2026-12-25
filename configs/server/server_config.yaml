@@ -1,0 +1,6 @@
+server:
+  model: step-5
+  base_url: https://co.air-outer.com/v1
+  api_key_env: AIR_OUTER_API_KEY
+  extra_body:
+    reasoning_effort: medium

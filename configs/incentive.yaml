@@ -1,0 +1,24 @@
+# 按总预算进行多段招募。此配置不使用基础训练的固定轮数和统一题量。
+mode: incentive
+clients: configs/clients/client_config.yaml
+server: configs/server/server_config.yaml
+databases: dataset/databases
+initial_skill: null
+work_max_tokens: 1000
+reflect_times: 1
+skill_max_tokens: 2000
+
+clients_per_round: 3
+rounds_per_segment: 5
+alpha: 0.2
+seed: null                  # 可设置整数以复现首段随机选档
+total_budget: null          # 人民币元，建议用带引号的十进制字符串
+scores_path: null           # 同批能力评估的 scores.json，或显式选择 --assess
+assessment: configs/assessment.yaml
+cost_defaults:              # 每题用量包含分摊的反思开销
+  extra_input_tokens: null  # 单题总输入（含缓存命中）减去段首 Skill 长度
+  cached_input_tokens: 0    # 单题总输入中预计命中缓存的部分，默认按无缓存估计
+  output_tokens: null       # 单题预计输出
+
+request_timeout: 120
+# Skill 与补丁使用 src/common/skill_tokens.py 的统一口径，API 用量按响应另记。

@@ -1,0 +1,10 @@
+# 基础联邦训练。使用客户端配置中的全部客户端，按全局轮号同步。
+rounds: 5
+questions_per_round: 10
+clients: configs/clients/client_config.yaml
+server: configs/server/server_config.yaml
+databases: dataset/databases
+initial_skill: null  # 未配置时从空白 v0.md 开始
+work_max_tokens: 1000
+reflect_times: 1
+skill_max_tokens: 2000

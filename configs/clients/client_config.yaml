@@ -1,0 +1,129 @@
+# exec_score 为 experiment/执行能力评分/排名.csv 的 200 题综合正确率。
+# 单题预计用量中的 null 沿用 incentive.yaml 的 cost_defaults。
+clients:
+  client_1:
+    exec_score: 0.615
+    cost_params: {extra_input_tokens: null, cached_input_tokens: null, output_tokens: null}
+    train_data_path: dataset/clients/client_01/train.jsonl
+    test_data_path: dataset/buyer/test/test.jsonl
+    val_data_path: dataset/buyer/validation/validation.jsonl
+    reflection_data_path: dataset/buyer/reflection/inputs.jsonl
+    model: step-5
+    base_url: https://tokenrhythm.studio/v1
+    api_key_env: TOKENRHYTHM_KEY
+    temperature: 0
+    extra_body:
+      thinking:
+        type: enabled
+      reasoning_effort: medium
+
+  client_2:
+    exec_score: 0.625
+    cost_params: {extra_input_tokens: null, cached_input_tokens: null, output_tokens: null}
+    train_data_path: dataset/clients/client_02/train.jsonl
+    test_data_path: dataset/buyer/test/test.jsonl
+    val_data_path: dataset/buyer/validation/validation.jsonl
+    reflection_data_path: dataset/buyer/reflection/inputs.jsonl
+    model: deepseek-v4.1-flash-1214
+    base_url: https://tokenrhythm.studio/v1
+    api_key_env: TOKENRHYTHM_KEY
+    temperature: 0
+    extra_body:
+      thinking:
+        type: enabled
+      reasoning_effort: medium
+
+  client_3:
+    exec_score: 0.680
+    cost_params: {extra_input_tokens: null, cached_input_tokens: null, output_tokens: null}
+    train_data_path: dataset/clients/client_03/train.jsonl
+    test_data_path: dataset/buyer/test/test.jsonl
+    val_data_path: dataset/buyer/validation/validation.jsonl
+    reflection_data_path: dataset/buyer/reflection/inputs.jsonl
+    model: MiniMax-M4
+    base_url: https://llmapi.paratera.com/v1
+    api_key_env: PARATERA_API_KEY
+    temperature: 0
+    extra_body:
+      thinking:
+        type: enabled
+      reasoning_effort: low
+
+  client_4:
+    exec_score: 0.745
+    cost_params: {extra_input_tokens: null, cached_input_tokens: null, output_tokens: null}
+    train_data_path: dataset/clients/client_04/train.jsonl
+    test_data_path: dataset/buyer/test/test.jsonl
+    val_data_path: dataset/buyer/validation/validation.jsonl
+    reflection_data_path: dataset/buyer/reflection/inputs.jsonl
+    model: MiMo-V2.6-Pro
+    base_url: https://llmapi.paratera.com/v1
+    api_key_env: PARATERA_API_KEY
+    temperature: 0
+    extra_body:
+      thinking:
+        type: enabled
+      reasoning_effort: medium
+
+  client_5:
+    exec_score: 0.655
+    cost_params: {extra_input_tokens: null, cached_input_tokens: null, output_tokens: null}
+    train_data_path: dataset/clients/client_05/train.jsonl
+    test_data_path: dataset/buyer/test/test.jsonl
+    val_data_path: dataset/buyer/validation/validation.jsonl
+    reflection_data_path: dataset/buyer/reflection/inputs.jsonl
+    model: glm-5.3-flash
+    base_url: https://tokenrhythm.studio/v1
+    api_key_env: TOKENRHYTHM_KEY
+    temperature: 0
+    extra_body:
+      thinking:
+        type: enabled
+      reasoning:
+        effort: medium
+
+  client_6:
+    exec_score: 0.745
+    cost_params: {extra_input_tokens: null, cached_input_tokens: null, output_tokens: null}
+    train_data_path: dataset/clients/client_06/train.jsonl
+    test_data_path: dataset/buyer/test/test.jsonl
+    val_data_path: dataset/buyer/validation/validation.jsonl
+    reflection_data_path: dataset/buyer/reflection/inputs.jsonl
+    model: GLM-5.4
+    base_url: https://llmapi.paratera.com/v1
+    api_key_env: PARATERA_API_KEY
+    temperature: 0
+    extra_body:
+      thinking:
+        type: enabled
+      reasoning_effort: low
+
+  client_7:
+    exec_score: 0.605
+    cost_params: {extra_input_tokens: null, cached_input_tokens: null, output_tokens: null}
+    train_data_path: dataset/clients/client_07/train.jsonl
+    test_data_path: dataset/buyer/test/test.jsonl
+    val_data_path: dataset/buyer/validation/validation.jsonl
+    reflection_data_path: dataset/buyer/reflection/inputs.jsonl
+    model: Hy4-Flash
+    base_url: https://llmapi.paratera.com/v1
+    api_key_env: PARATERA_API_KEY
+    temperature: 0
+    extra_body:
+      thinking:
+        type: disabled
+
+  client_8:
+    exec_score: 0.685
+    cost_params: {extra_input_tokens: null, cached_input_tokens: null, output_tokens: null}
+    train_data_path: dataset/clients/client_10/train.jsonl
+    test_data_path: dataset/buyer/test/test.jsonl
+    val_data_path: dataset/buyer/validation/validation.jsonl
+    reflection_data_path: dataset/buyer/reflection/inputs.jsonl
+    model: hy4
+    base_url: https://tokenrhythm.studio/v1
+    api_key_env: TOKENRHYTHM_KEY
+    temperature: 0
+    extra_body:
+      thinking:
+        type: disabled

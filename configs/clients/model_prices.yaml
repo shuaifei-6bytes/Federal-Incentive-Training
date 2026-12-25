@@ -1,0 +1,52 @@
+# 默认价来自 2026-12-22 核对的模型价格表。
+# 单位为人民币元/百万 Token，依次为未命中输入、输出、缓存命中输入。
+# DeepSeek 默认按闲时价。保留原表忙时两项单价，仅适用于显式指定忙时且无缓存。
+# 价格用字符串保存，避免小数先转换为浮点数。按客户端的 base_url 和 model 查找。
+
+# 阿里云百炼，北京地域
+# https://help.aliyun.com/zh/model-studio/model-pricing
+https://dashscope.aliyuncs.com/compatible-mode/v1:
+  deepseek-v4-flash-0731:
+    standard: ["3", "9"]
+    off_peak: ["1.5", "4.5", "0.15"]
+    schedule: dashscope
+  qwen3.7-flash:
+    # 按单次请求的输入量确定整次请求的价格，包含上界。百炼计费的 1K = 1000。
+    tiers:
+      32000: ["0.2", "0.8", "0.04"]
+      256000: ["0.6", "2.4", "0.12"]
+      1000000: ["1.2", "4.8", "0.24"]
+  qwen3.8-flash:
+    tiers:
+      1000000: ["0.8", "2.7", "0.1"]
+
+# 基元律动公开模型页和对应价格数据
+# https://tokenrhythm.studio/models
+# https://tokenrhythm.studio/api/models
+# standard 取 inputPrice 和 outputPrice。
+https://tokenrhythm.studio/v1:
+  ling-3.1-flash:
+    standard: ["2", "6", "0.4"]
+  mimo-v2.6-flash:
+    # 平台的价格说明字段为“待确认”，数值字段与供应商金山云的计费表一致。
+    # https://docs.ksyun.com/documents/45801?type=3
+    standard: ["1", "2", "0.02"]
+  deepseek-v4.1-flash-1214:
+    # 基元律动标注“原厂峰谷”，时段与百炼不同。
+    # https://tokenrhythm.studio/docs/updates
+    # https://api-docs.deepseek.com/zh-cn/quick_start/pricing/
+    standard: ["2", "8"]
+    off_peak: ["1", "4", "0.02"]
+    schedule: deepseek
+  xing4.1-preview:
+    standard: ["1.5", "6", "0.03"]
+  qwen3.8-27b:
+    standard: ["3", "12", "0.6"]
+  seed-2.1-turbo:
+    standard: ["3", "15", "0.6"]
+  hy4:
+    standard: ["6", "18", "0.3"]
+  step-5:
+    standard: ["7", "20", "0.7"]
+  glm-5.3-flash:
+    standard: ["0.8", "2.8", "0.23"]
